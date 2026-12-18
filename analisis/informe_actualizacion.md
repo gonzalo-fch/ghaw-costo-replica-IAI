@@ -3,7 +3,7 @@
 ## Implementación
 
 - `analysis_utils.py` centraliza estadísticos y aplica la clasificación revisada a las filas en memoria. `classify_workflows.py` convierte las decisiones versionadas en el registro, catálogo y matriz de transiciones. `build_consolidated_csv.py` documenta que el consolidado conserva los campos históricos.
-- `analyze_rq1.py` calcula descriptivos por ejecución y repositorio, intervalos, concentración y comparaciones monetarias. `analyze_rq2.py` calcula composición acumulada e individual. `analyze_rq3.py` recalcula por tarea, workflow y subconjunto. `analyze_rq4.py` aplica las etiquetas activas en su entrada directa. `analyze_rq5.py` importa los estadísticos desde el módulo compartido.
+- `analyze_rq1.py` calcula descriptivos por ejecución y repositorio, intervalos, concentración y comparaciones monetarias. `analyze_rq2.py` calcula composición acumulada e individual. `analyze_rq3.py` recalcula por tarea, workflow y subconjunto.
 - `plot_rq1_distribution.py`, `plot_comparisons.py` y `plot_boxplots.py` generan las tres figuras definitivas. `plot_support.py` exporta las figuras en PNG de 300 DPI. `generate_paper_tables.py` genera CSV, Markdown y LaTeX.
 - `run_analysis.py` verifica las entradas, orquesta la reproducción y genera el manifiesto y el índice. `validate_analysis.py`, `test_replication.py` y `historical_regression.json` comprueban resultados y artefactos.
 - Los generadores existentes se reutilizaron. Las nuevas entradas son [decisiones revisadas](clasificacion/decisiones.csv) y [taxonomía](clasificacion/taxonomia.csv).
@@ -119,7 +119,6 @@ Se actualizaron en sus rutas las tres tablas de RQ1–RQ3 y la figura de composi
 - Antes de retirar las exportaciones vectoriales, la ejecución completa desde CSV registró 92 aprobadas, 0 fallidas y 1 fuera de alcance. Los 91 hashes pasaron `--verify` en ambos modos. Los artefactos coincidieron entre modos, salvo el campo de procedencia del índice CSV.
 - Las ejecuciones individuales de RQ1 con sensibilidad, RQ2 y RQ3 se verificaron antes de retirar las exportaciones vectoriales. Aprobaron 52, 43 y 49 validaciones, respectivamente, con cero fallos. Las ejecuciones individuales omiten regresiones de las preguntas que no se seleccionaron.
 - Los dos consolidados y el inventario de jobs coinciden con los SHA-256 históricos. Se comprobaron las referencias históricas de RQ1 y RQ2 y las identidades de cobertura.
-- En RQ4 se renovaron exclusivamente los resultados agrupados por tarea en `rq4_groups.csv` y `rq4_groups_samples.csv`. Los demás CSV, las tablas y las figuras de RQ4 y todos los artefactos de RQ5 conservaron sus hashes anteriores.
 - Se verificaron visualmente las tres figuras y se validaron márgenes, superposición de rótulos y resolución. Las tablas se regeneraron desde los CSV y se cotejaron byte a byte. El entorno carecía de un compilador LaTeX para verificar la maquetación en el artículo.
 
 ## Comandos de reproducción

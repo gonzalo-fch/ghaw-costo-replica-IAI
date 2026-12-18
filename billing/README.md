@@ -33,7 +33,7 @@ billing/
 | [`task_categories.csv`](legacy/task_categories.csv) | Mapa `run → categoría` de los 5 casos. |
 | [`extraction_times.csv`](legacy/extraction_times.csv) | Tiempos de extracción de los 5 casos. |
 
-El análisis vigente (RQ1–RQ5) está en [`../analisis/`](../analisis/).
+El análisis vigente (RQ1–RQ3) está en [`../analisis/`](../analisis/).
 
 ## `docs/`
 

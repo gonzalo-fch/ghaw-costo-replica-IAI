@@ -1,6 +1,6 @@
 # Reproducción del análisis de costos
 
-El módulo reconstruye tablas, figuras y evidencia de RQ1–RQ5 con GHAW-H v0.1.2 y la extracción congelada `08e1a1b1`. El campo `dataset_version` combina el identificador de la extracción y el hash del inventario. El manifiesto registra también los hashes de las decisiones de clasificación, del código y de los artefactos. [Inventario congelado](dataset_snapshot.json) · [Manifiesto](output/analysis_manifest.json)
+El módulo reconstruye tablas, figuras y evidencia de RQ1–RQ3 con GHAW-H v0.1.2 y la extracción congelada `08e1a1b1`. El campo `dataset_version` combina el identificador de la extracción y el hash del inventario. El manifiesto registra también los hashes de las decisiones de clasificación, del código y de los artefactos. [Inventario congelado](dataset_snapshot.json) · [Manifiesto](output/analysis_manifest.json)
 
 ## Entradas
 
@@ -24,8 +24,6 @@ La selección histórica considera un workflow disponible por repositorio, sigui
 - **RQ1.** El costo acumulado por repositorio suma únicamente las ejecuciones analizadas del workflow seleccionado. La CCDF calcula `100 × #{costo ≥ x} / n` únicamente en la muestra principal. `pct_gt` representa el límite por la derecha de cada valor observado y determina el escalón hasta el valor siguiente. La escala horizontal es `log10(1 + x / 0.001 USD)` con etiquetas en USD. Los CSV detallados conservan intervalos, concentración y comparaciones con operadores explícitos.
 - **RQ2.** La participación acumulada es `100 × suma del componente / suma del total` en ejecuciones con ambos componentes y total registrados. La participación individual se calcula para ejecuciones de costo total positivo. El CSV individual contiene ambos componentes y la tabla de respaldo usa dos decimales para las participaciones.
 - **RQ3.** Las estadísticas y la fila total de la tabla se calculan sobre todas las ejecuciones correspondientes, incluyendo ceros. El boxplot usa únicamente costos positivos en escala logarítmica base 10. Dibuja cuartiles, mediana, bigotes de Tukey, todos los puntos externos y el máximo. Las etiquetas muestran el número total y la cantidad y proporción de ceros. El contraste `sin_dudosos` se calcula sobre asignaciones confirmadas.
-- **RQ4.** Spearman es la correlación de Pearson entre rangos promedio para empates, sobre pares finitos por predictor y costo. Requiere al menos tres pares y variación en ambas series. Los agrupamientos por tarea emplean las decisiones activas.
-- **RQ5.** Se distinguen éxito, no éxito y conclusión desconocida. Las participaciones de costo usan el costo disponible de cada subconjunto como denominador. Los análisis complementarios de Actions documentan disponibilidad histórica y cobertura del detalle de jobs.
 
 ## Clasificación de tareas
 
@@ -62,7 +60,6 @@ El modo JSON verifica los hashes congelados y valida los artefactos en un direct
 | RQ1 | [Tabla de referencia](tablas/tabla_rq1.tex), [CCDF](figuras/rq1/ccdf.png), [CSV detallados](output/) |
 | RQ2 | [Tabla de respaldo](tablas/tabla_rq2.tex), [composición acumulada](figuras/rq2/rq2_composicion_pct.png), [CSV detallados](output/) |
 | RQ3 | [Tabla de referencia](tablas/tabla_rq3.tex), [boxplot](figuras/rq3/boxplot_categoria.png), [CSV detallados](output/) |
-| RQ4 y RQ5 | [Índice de evidencia](evidencia_resultados.md) |
 | Integridad, procedencia y validaciones | [Índice CSV](output/evidence_index.csv), [manifiesto](output/analysis_manifest.json), [registro de validación](output/validation_log.json), [regresiones históricas](tests/historical_regression.json) |
 
 `--verify` verifica los SHA-256 publicados en el manifiesto y comprueba el estado de validación. En el índice de evidencia, los identificadores del artículo enlazan con las salidas y con los CSV, filtros y generadores que las respaldan.

@@ -1,6 +1,6 @@
 # ghaw-costo-replica-IAI
 
-Paquete de réplica del estudio **"¿Cuánto cuesta la automatización? Anatomía del costo de GitHub Agentic Workflows en repositorios públicos"** (versión del ramo, preguntas RQ1–RQ3).
+Paquete de réplica del estudio **"¿Cuánto cuesta la automatización? Anatomía del costo de GitHub Agentic Workflows en repositorios públicos"** (preguntas RQ1–RQ3).
 
 Este repositorio reproduce las tablas, figuras y evidencia de las tres preguntas de investigación a partir de la extracción congelada (`08e1a1b1`) y de la clasificación de tareas versionada.
 
