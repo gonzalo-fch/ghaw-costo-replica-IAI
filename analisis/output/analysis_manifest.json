@@ -6,9 +6,7 @@
   "rq": [
     1,
     2,
-    3,
-    4,
-    5
+    3
   ],
   "parameters": {
     "figure_format": "png",
@@ -232,401 +230,71 @@
     "display": "USD acumulados 2 decimales, estadísticas de costo 4, porcentajes 2, rho 3 en tablas."
   },
   "validation_counts": {
-    "passed": 91,
+    "passed": 68,
     "failed": 0,
     "skipped": 1
   },
   "validation_file": "output/validation_log.json",
   "evidence_index": "output/evidence_index.csv",
-  "generated": {
-    "evidencia_resultados.md": {
-      "sha256": "43c88b4051fc0a8f6229e485d1c411b73998fa206f15faad9eaf95345124e666",
-      "bytes": 6132
-    },
-    "figuras/boxplot_costo_por_engine.png": {
-      "sha256": "2f6e3357dd0de3a8d344b69d059ab2dd3931dc00779b5357fbc05368a2087d59",
-      "bytes": 145303
-    },
-    "figuras/boxplot_costo_por_engine_sensibilidad.png": {
-      "sha256": "a718634073b95b86b8165ecdfb9d3d4bd6ad176c1c5bb99033ff897b19db2276",
-      "bytes": 148563
-    },
-    "figuras/boxplot_costo_por_modelo.png": {
-      "sha256": "2e72fd2715408b6cfd77dd00adccd87ef4e46e2048574eb98ec7c6be5b4abb74",
-      "bytes": 145219
-    },
-    "figuras/boxplot_costo_por_modelo_sensibilidad.png": {
-      "sha256": "fc4e5ba440870d589e83cc6002cbd43e39a10285a9bad59ae668c75987c60b37",
-      "bytes": 147366
-    },
-    "figuras/boxplot_costo_por_resultado.png": {
-      "sha256": "004b4e50b3103a2ffe884499c1c4fc981f940041a10588b4dba4cd4d86a9ccb9",
-      "bytes": 110623
-    },
-    "figuras/boxplot_costo_por_resultado_sensibilidad.png": {
-      "sha256": "785d302df764a3c25fb2e1ded4259d48fa4ccd981d7279fb7325484197ec6758",
-      "bytes": 113012
-    },
-    "figuras/rq1/ccdf.png": {
-      "sha256": "d2ee02355f4a5380a50bb50e52a346cf6248545445625439ceba920eac7f97a9",
-      "bytes": 57485
-    },
-    "figuras/rq2/rq2_composicion_pct.png": {
-      "sha256": "022a35cc2e03de48f8aa7254a07589abe5f301380da35ee471393fb84a8553e6",
-      "bytes": 61140
-    },
-    "figuras/rq3/boxplot_categoria.png": {
-      "sha256": "1e9bffc9025082c3350adac5ce519f768450c3ea2fab789083519a1e38bf7a4e",
-      "bytes": 166673
-    },
-    "figuras/rq4/rq4_dispersion_actions.png": {
-      "sha256": "284dad2b4358b6a5e68900a69d28a6bef3040a6dd61cb1413a643139425facb0",
-      "bytes": 122986
-    },
-    "figuras/rq4/rq4_dispersion_solicitudes.png": {
-      "sha256": "4fd38fe7b98d6661f1f03e885692fc4cf76ed3d85503e3db08aa25f3cb690b74",
-      "bytes": 203666
-    },
-    "figuras/rq4/rq4_dispersion_tokens.png": {
-      "sha256": "05eec7467a7f3126c1d043aa3b618127b548653df24d8dc2be4ada35092b4a97",
-      "bytes": 193617
-    },
-    "figuras/rq4/rq4_matriz.png": {
-      "sha256": "c60d78de2b080b27cc168d3b25dc29fe714bdcef33f5fdbeddf6cbb1ce98c380",
-      "bytes": 158570
-    },
-    "figuras/rq4/rq4_spearman.png": {
-      "sha256": "10eab8d992a1c958b58e6dc101abf88bf2d0081b123137c6e4083fa316737b60",
-      "bytes": 126057
-    },
-    "figuras/rq5/rq5_acumulado.png": {
-      "sha256": "e2e644122943ac70253ddeac40414e6aaa9934ee0d9be60204b99694d13d1e24",
-      "bytes": 55127
-    },
-    "figuras/rq5/rq5_costo_resultado.png": {
-      "sha256": "f53d6bccbeea62912f7502b934c80543f135215113efdcaec3c3dcac271877fc",
-      "bytes": 58386
-    },
-    "figuras/rq5/rq5_media_mediana.png": {
-      "sha256": "893d5d023da23d1ea1a0781f77606054a5ccb4a30782cae0e06b2c91adacd723",
-      "bytes": 58209
-    },
-    "figuras/rq5/rq5_runs_y_costo.png": {
-      "sha256": "aa7a438f75cc66adce11e49d7b004ddf317e2b1b20870d8e6ee02d818c4573b7",
-      "bytes": 83704
-    },
-    "output/analisis_consolidado.csv": {
-      "sha256": "4842d00606a3d72e8dd0c4929a50a3058ed28ce089f08e9701cd834b56fa0fc9",
-      "bytes": 2549300,
-      "rows": 3625
-    },
-    "output/analisis_consolidado_all.csv": {
-      "sha256": "94a95b6730265892bf6edb706a8446e38c1f3a55ff07cc25d38c07cfd163d8d2",
-      "bytes": 6842349,
-      "rows": 8068
-    },
-    "output/audit_aic.csv": {
-      "sha256": "88701e8b037fad1ce1d661bc863ddd6fdd494629693cebed572bb0710117b035",
-      "bytes": 1834027,
-      "rows": 8068
-    },
-    "output/audit_aic.md": {
-      "sha256": "aa95f29db6e52b738e7271856e00e62f2c30ef2fd051dba2804b4d4a4b35f5dc",
-      "bytes": 400
-    },
-    "output/audit_aic_summary.csv": {
-      "sha256": "1e440c0c88edba88c293a8f5fc1690037a3b2518804c6c9f297c9899bf037889",
-      "bytes": 284,
-      "rows": 6
-    },
-    "output/audit_duration_anomalies.csv": {
-      "sha256": "c55fffdaf4619e06b910e3220964c257efeb08989a3f2b3dec407500ca7692ce",
-      "bytes": 13164,
-      "rows": 49
-    },
-    "output/audit_duration_anomalies.md": {
-      "sha256": "3f90f2062b4ec136950de5016b4537211b1d06a4094ff6e1cb343be8a77175e1",
-      "bytes": 380
-    },
-    "output/audit_duration_jobs.csv": {
-      "sha256": "2b52514a9fbc4b60344ea9b4d559550dca108c0bb6eeb6a59bbc9a6b4899bc17",
-      "bytes": 64680,
-      "rows": 282
-    },
-    "output/audit_duration_summary.csv": {
-      "sha256": "a8f2be6575bea21fbbb25267eac8706264c88b295109a7f7e4527929889ffce9",
-      "bytes": 312,
-      "rows": 5
-    },
-    "output/coverage.csv": {
-      "sha256": "a15592f0777ebee6b1563fa9dc05e7be04027966fc95bc36d2c140fb50871617",
-      "bytes": 523,
-      "rows": 14
-    },
-    "output/evidence_index.csv": {
-      "sha256": "39eb7ba5795ed0e2cac8a5a633fa74a8c9ea522080fd3dc63646f83a71f342ad",
-      "bytes": 22569,
-      "rows": 39
-    },
-    "output/rq1_by_repo.csv": {
-      "sha256": "171aa71c628da00c7cab9e8b2feaeafcbc53434dca17d84d1a3f8b81e770b6d8",
-      "bytes": 29293,
-      "rows": 107
-    },
-    "output/rq1_by_repo_samples.csv": {
-      "sha256": "275c0eed40523e23032b36d0b5f557f8c0b79af41615a94ec4372874f345d624",
-      "bytes": 31761,
-      "rows": 107
-    },
-    "output/rq1_by_workflow.csv": {
-      "sha256": "573b287e6ecad6e2568e0a79378080ca84afda3b093d9e9ab4fed99533f3a4a1",
-      "bytes": 27205,
-      "rows": 107
-    },
-    "output/rq1_by_workflow_samples.csv": {
-      "sha256": "e0ddf7c030f7fa80c3af0a7d575b05820218beb5ca59426290788e9454ebd411",
-      "bytes": 29673,
-      "rows": 107
-    },
-    "output/rq1_ccdf.csv": {
-      "sha256": "5576563d8e62b303495461bd32cc143d604a981d69ea5fc5583ed63c2c8104bb",
-      "bytes": 190575,
-      "rows": 1845
-    },
-    "output/rq1_cost_thresholds.csv": {
-      "sha256": "6b40c6910872081acf9a88b80202489a7110f0957f07b9df82a66412c571556c",
-      "bytes": 463,
-      "rows": 7
-    },
-    "output/rq1_equal_workflow.csv": {
-      "sha256": "078298e68abe5fdfaaf31b01a5ff50c991bb62b77fcdb30f4c9d67ecf09cc806",
-      "bytes": 641,
-      "rows": 2
-    },
-    "output/rq1_lorenz.csv": {
-      "sha256": "441d64dc73fe447fac6b65b105ac1769b96d58fab0982aa4ca1fc0da6b78d0c5",
-      "bytes": 225116,
-      "rows": 3626
-    },
-    "output/rq1_repo_concentration.csv": {
-      "sha256": "2cef2c8f2b3fce9063fdead4ac99b959ffcc2b39fb2a8bfc8005c3d5fe646594",
-      "bytes": 585,
-      "rows": 4
-    },
-    "output/rq1_repo_intervals.csv": {
-      "sha256": "988392066c9cdc2126113d6da801c0cb67f85de5d45d07f307e783a196f77381",
-      "bytes": 85,
-      "rows": 5
-    },
-    "output/rq1_repo_summary.csv": {
-      "sha256": "2e453f9401610509c03ed7d28d3d82c5886d350f248078734a2df201ebaeeebf",
-      "bytes": 308,
-      "rows": 1
-    },
-    "output/rq1_repo_thresholds.csv": {
-      "sha256": "5b4056175e97c427aa50e9cbc60f3f65275ebfd5a451eba0807fa7295a24bae2",
-      "bytes": 170,
-      "rows": 2
-    },
-    "output/rq1_summary.csv": {
-      "sha256": "3a86322de8a03dc041f38086f2d3bf73349af561ac8cb6f241e1370a29249905",
-      "bytes": 745,
-      "rows": 1
-    },
-    "output/rq1_table.csv": {
-      "sha256": "b53c2702e54f4f7d93993b8c3082d28b407ba3cde94dcf0dddbc681ffc0428cd",
-      "bytes": 334,
-      "rows": 8
-    },
-    "output/rq2_by_category.csv": {
-      "sha256": "2b363c21ae37952596cd9ebdf7e4c874028783da1a8958d0ba550cec62cb9673",
-      "bytes": 3294,
-      "rows": 10
-    },
-    "output/rq2_by_category_samples.csv": {
-      "sha256": "7c40a898843e6bd267aff73191d04a02f66d647fdd66381e566217b3ffc3579b",
-      "bytes": 6709,
-      "rows": 20
-    },
-    "output/rq2_by_repo.csv": {
-      "sha256": "d6dda688fe9e0cd2d673e6a544788cbaa1c8654e8abf81088e5ae029a2613770",
-      "bytes": 26605,
-      "rows": 107
-    },
-    "output/rq2_by_repo_samples.csv": {
-      "sha256": "f6a0ba33a6ae349ac60f4f6367636cc049b7f172f41f67e285e67fe506d1575a",
-      "bytes": 58051,
-      "rows": 214
-    },
-    "output/rq2_by_workflow.csv": {
-      "sha256": "c6e9514d84e59b2185d8c1e7b0f96b431db34ed6bd41228a5f152d34ff5bc7bf",
-      "bytes": 32988,
-      "rows": 107
-    },
-    "output/rq2_by_workflow_samples.csv": {
-      "sha256": "aaf0a15139d5334783854356eb9e187fe5fc91ae385ecfe00a6ebc4b972ec731",
-      "bytes": 70789,
-      "rows": 214
-    },
-    "output/rq2_individual.csv": {
-      "sha256": "de00e6aea77508fd37984f7f19ed8111fa7c8f840727d6b1aed9ca9a49e60983",
-      "bytes": 407056,
-      "rows": 6711
-    },
-    "output/rq2_summary.csv": {
-      "sha256": "6d19a7b9195ac9a381228e5e07b4a66897f2b8110c53cdb9ef4aae2275ba2a4b",
-      "bytes": 1026,
-      "rows": 2
-    },
-    "output/rq2_table.csv": {
-      "sha256": "54860428603e968b96665da422d59b2f858fa65dc056aa5facc20059d519e312",
-      "bytes": 654,
-      "rows": 11
-    },
-    "output/rq3_by_workflow.csv": {
-      "sha256": "77ee077fc462ac28a07d2f0cd245f5c589d3aea242f68546bfe9a79cde13832d",
-      "bytes": 35589,
-      "rows": 107
-    },
-    "output/rq3_by_workflow_samples.csv": {
-      "sha256": "aa87cfa939e73732ca45c5208e2a7ed7ddcc587fc3a782520725743ddc4d2243",
-      "bytes": 111534,
-      "rows": 317
-    },
-    "output/rq3_summary.csv": {
-      "sha256": "5d96fab52c02728b15d307f80049f3567491a9f31291c17653bb60a5c8dcfac2",
-      "bytes": 11213,
-      "rows": 33
-    },
-    "output/rq3_table.csv": {
-      "sha256": "742ad35141789ab31e3f39042f0649b71bcff2f83eacb477ae41ed6bec4fc1c2",
-      "bytes": 694,
-      "rows": 12
-    },
-    "output/rq4_correlations.csv": {
-      "sha256": "7dcf8c9dd2f9f9ad02b67741d1131798a51b82afb5913fa485a1ce481fba4de0",
-      "bytes": 13570,
-      "rows": 60
-    },
-    "output/rq4_groups.csv": {
-      "sha256": "35a4c98d26672ae59bc7f92f09465b261f75bd37c74458f7a1713dfebb80ea59",
-      "bytes": 16188,
-      "rows": 73
-    },
-    "output/rq4_groups_samples.csv": {
-      "sha256": "dc11159c68ecd30c6f7cb60a347f6e6ac81a58b34cee7b31e5aa2689dc209fe1",
-      "bytes": 35841,
-      "rows": 146
-    },
-    "output/rq4_numeric.csv": {
-      "sha256": "8c852a22ad24d5abbb3a484ed448192b5025fd3dbc806df17da1d1736b9d37e0",
-      "bytes": 1908,
-      "rows": 10
-    },
-    "output/rq4_spearman_sin_outliers.csv": {
-      "sha256": "328250d1cebbfbb032ece2175417a6de503c67e1b2aad08974359d87b155b31b",
-      "bytes": 1877,
-      "rows": 10
-    },
-    "output/rq5_by_conclusion.csv": {
-      "sha256": "6927ae2a114cc4c5a585489e0ecbcd340de98b6bd0f87edfd44b0482fa39e412",
-      "bytes": 3929,
-      "rows": 15
-    },
-    "output/rq5_summary.csv": {
-      "sha256": "cd7421fd7be174f6911103dd8b96aa284bba136330de266203169e9ad2859e64",
-      "bytes": 1283,
-      "rows": 4
-    },
-    "output/validation_log.json": {
-      "sha256": "e307999a1559ee4d73be9f4b4e235cca9b39ab930b30722d5684816437079704",
-      "bytes": 10213
-    },
-    "output/workflow_categories_doubtful.csv": {
-      "sha256": "4910a9d7da9bfa5decf2cfaeac39629e40bd3bdb0990d56945c61a7f7a2ec355",
-      "bytes": 5617,
-      "rows": 7
-    },
-    "output/workflow_category_catalog.csv": {
-      "sha256": "a6b92068c5b7a37979be8f75ebf56b2f3195e529fe9b9fc047ae9ce707f0c0c9",
-      "bytes": 4244,
-      "rows": 11
-    },
-    "output/workflow_category_transitions.csv": {
-      "sha256": "2de36e7556399a2b2ffdee3c033e9b82a2a0c26652a4bcb97f1dd068ff26e69e",
-      "bytes": 949,
-      "rows": 24
-    },
-    "output/workflow_classification.csv": {
-      "sha256": "71205fc3951c0c2c143999581d8a5a23e063ec11dc5d710a9c429169a15746d6",
-      "bytes": 97971,
-      "rows": 129
-    },
-    "tablas/tabla_auditoria_aic.md": {
-      "sha256": "92c74119565c6e39e9fcb65d584eb054bfcbd770cf5ee19fa0dc87c9b328a718",
-      "bytes": 360
-    },
-    "tablas/tabla_auditoria_aic.tex": {
-      "sha256": "0879fdb5ac4eb53695faf429ef68a88e4989b89c267be9c49709e90bcbc70798",
-      "bytes": 598
-    },
-    "tablas/tabla_auditoria_duracion.md": {
-      "sha256": "0f8dd01065ed7edb01792531c1e2c817004768375b0879278f4a2b15265106c5",
-      "bytes": 360
-    },
-    "tablas/tabla_auditoria_duracion.tex": {
-      "sha256": "15ff8710226d52d327261027af60cdcb5dfb244f1e83b81cd6a8a07d8aab9b41",
-      "bytes": 693
-    },
-    "tablas/tabla_rq1.md": {
-      "sha256": "1870fa31f368329fbd5d360e5707cce9153a82582e86a0bf54fd981c2d0d7205",
-      "bytes": 419
-    },
-    "tablas/tabla_rq1.tex": {
-      "sha256": "a55affb17f4496578dfaa0066ff70bc4cc902af21672fad5e0a42a1f43488989",
-      "bytes": 591
-    },
-    "tablas/tabla_rq2.md": {
-      "sha256": "626fe3d10cd01fedebb30ae3d38eb0f5ff6cef5912c71dc8c83cea2eec3dc190",
-      "bytes": 675
-    },
-    "tablas/tabla_rq2.tex": {
-      "sha256": "97efdcdf3ac969e591ac5f766068d6c600859104e6c5b983e4d78c94228ec25f",
-      "bytes": 924
-    },
-    "tablas/tabla_rq3.md": {
-      "sha256": "81f7e15cdca5937b1ea4b43bc4f95e56fd23862ea4cb7d6b032d1ba8b6919e01",
-      "bytes": 774
-    },
-    "tablas/tabla_rq3.tex": {
-      "sha256": "c85a155730d6ed802b349331ce42e332a53b7263bcae114435f0c56003b87ff4",
-      "bytes": 1053
-    },
-    "tablas/tabla_rq4.md": {
-      "sha256": "b84b8655f8ddf43f4960af1bd36fe1bbea8c2484828469463768377e09f9ed73",
-      "bytes": 569
-    },
-    "tablas/tabla_rq4.tex": {
-      "sha256": "aa4f493edfd58dcba22ef6aef4797a283d58e9c56f7164097805df7a62ac08a0",
-      "bytes": 814
-    },
-    "tablas/tabla_rq5.md": {
-      "sha256": "b427875f767dda67f31608023f8159b83bb06a7268960e8b197502d670cca7f9",
-      "bytes": 299
-    },
-    "tablas/tabla_rq5.tex": {
-      "sha256": "6bc933224dcc48ac2a737f707f2f54bf2c8e063c5038549abe30cb629769eb8e",
-      "bytes": 542
-    },
-    "tablas/tabla_rq5_conclusion.md": {
-      "sha256": "54acfcf23d96e50e8fbf486e930652210695555f318c52b9fbd5190f3356f843",
-      "bytes": 400
-    },
-    "tablas/tabla_rq5_conclusion.tex": {
-      "sha256": "431f534adc7ae9ffac7516e15d842ef939db53af4d9746d2932813878abf1849",
-      "bytes": 641
-    }
-  },
+  "generated": [
+    "evidencia_resultados.md",
+    "figuras/rq1/ccdf.png",
+    "figuras/rq2/rq2_composicion_pct.png",
+    "figuras/rq3/boxplot_categoria.png",
+    "output/analisis_consolidado.csv",
+    "output/analisis_consolidado_all.csv",
+    "output/audit_aic.csv",
+    "output/audit_aic.md",
+    "output/audit_aic_summary.csv",
+    "output/audit_duration_anomalies.csv",
+    "output/audit_duration_anomalies.md",
+    "output/audit_duration_jobs.csv",
+    "output/audit_duration_summary.csv",
+    "output/coverage.csv",
+    "output/evidence_index.csv",
+    "output/rq1_by_repo.csv",
+    "output/rq1_by_repo_samples.csv",
+    "output/rq1_by_workflow.csv",
+    "output/rq1_by_workflow_samples.csv",
+    "output/rq1_ccdf.csv",
+    "output/rq1_cost_thresholds.csv",
+    "output/rq1_equal_workflow.csv",
+    "output/rq1_lorenz.csv",
+    "output/rq1_repo_concentration.csv",
+    "output/rq1_repo_intervals.csv",
+    "output/rq1_repo_summary.csv",
+    "output/rq1_repo_thresholds.csv",
+    "output/rq1_summary.csv",
+    "output/rq1_table.csv",
+    "output/rq2_by_category.csv",
+    "output/rq2_by_category_samples.csv",
+    "output/rq2_by_repo.csv",
+    "output/rq2_by_repo_samples.csv",
+    "output/rq2_by_workflow.csv",
+    "output/rq2_by_workflow_samples.csv",
+    "output/rq2_individual.csv",
+    "output/rq2_summary.csv",
+    "output/rq2_table.csv",
+    "output/rq3_by_workflow.csv",
+    "output/rq3_by_workflow_samples.csv",
+    "output/rq3_summary.csv",
+    "output/rq3_table.csv",
+    "output/validation_log.json",
+    "output/workflow_categories_doubtful.csv",
+    "output/workflow_category_catalog.csv",
+    "output/workflow_category_transitions.csv",
+    "output/workflow_classification.csv",
+    "tablas/tabla_auditoria_aic.md",
+    "tablas/tabla_auditoria_aic.tex",
+    "tablas/tabla_auditoria_duracion.md",
+    "tablas/tabla_auditoria_duracion.tex",
+    "tablas/tabla_rq1.md",
+    "tablas/tabla_rq1.tex",
+    "tablas/tabla_rq2.md",
+    "tablas/tabla_rq2.tex",
+    "tablas/tabla_rq3.md",
+    "tablas/tabla_rq3.tex"
+  ],
   "warnings": [
     "La evidencia primaria de inferencia de estas ejecuciones no forma parte del snapshot.",
     "El snapshot no separa espera de aprobación de ejecución efectiva. Se conservan los importes históricos."

@@ -315,76 +315,6 @@
     "detail": ""
   },
   {
-    "check": "regression/rq4_numeric.csv/actions_vm_seconds",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_numeric.csv/output_tokens",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_numeric.csv/cache_read_tokens",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_numeric.csv/ai_request_count",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_numeric.csv/run_duration_ms_github",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_numeric.csv/cache_write_tokens",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_numeric.csv/jobs_count",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_numeric.csv/input_tokens",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_numeric.csv/failed_jobs_count",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq5_summary.csv/principal_con_outliers",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq5_summary.csv/sensibilidad_sin_outliers",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq5_by_conclusion.csv/principal_con_outliers/success",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq5_by_conclusion.csv/principal_con_outliers/failure",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq5_by_conclusion.csv/principal_con_outliers/cancelled",
-    "status": "passed",
-    "detail": ""
-  },
-  {
     "check": "regression/audit_aic_summary.csv/zero_recorded/False",
     "status": "passed",
     "detail": ""
@@ -411,51 +341,6 @@
   },
   {
     "check": "regression/historical_categories/rq3_summary.csv/sensibilidad_sin_outliers/Issues/PR",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_spearman_sin_outliers.csv/actions_vm_seconds",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_spearman_sin_outliers.csv/output_tokens",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_spearman_sin_outliers.csv/cache_read_tokens",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_spearman_sin_outliers.csv/ai_request_count",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_spearman_sin_outliers.csv/run_duration_ms_github",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_spearman_sin_outliers.csv/cache_write_tokens",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_spearman_sin_outliers.csv/jobs_count",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_spearman_sin_outliers.csv/input_tokens",
-    "status": "passed",
-    "detail": ""
-  },
-  {
-    "check": "regression/rq4_spearman_sin_outliers.csv/failed_jobs_count",
     "status": "passed",
     "detail": ""
   }
