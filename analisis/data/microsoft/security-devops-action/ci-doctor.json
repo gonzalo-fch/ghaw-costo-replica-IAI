@@ -1,0 +1,213 @@
+{
+  "repo_owner": "microsoft",
+  "repo_name": "security-devops-action",
+  "repo_full_name": "microsoft/security-devops-action",
+  "workflow_id": 246937213,
+  "workflow_name": "CI Doctor",
+  "workflow_file": ".github/workflows/ci-doctor.lock.yml",
+  "workflow_path": ".github/workflows/ci-doctor.md",
+  "repo_metadata": {
+    "repo_owner": "microsoft",
+    "repo_name": "security-devops-action",
+    "url": "https://github.com/microsoft/security-devops-action",
+    "license": "MIT",
+    "main_language": "JavaScript",
+    "forks": 60,
+    "stars": 159,
+    "created_at": "2019-08-26T22:50:23Z",
+    "updated_at": "2026-06-19T12:08:11Z",
+    "pushed_at": "2026-06-24T14:04:35Z"
+  },
+  "workflow_metadata": {
+    "path": ".github/workflows/ci-doctor.md",
+    "lock_path": ".github/workflows/ci-doctor.lock.yml",
+    "name": null,
+    "description": null,
+    "engine": null,
+    "source": null,
+    "timeout_minutes": null,
+    "on": [
+      "workflow_run",
+      "workflow_dispatch",
+      "roles"
+    ],
+    "safe_outputs": [
+      "noop",
+      "report-failure-as-issue",
+      "create-issue",
+      "add-labels",
+      "add-comment",
+      "create-pull-request"
+    ],
+    "frontmatter": "# CI Doctor - GitHub Agentic Workflow\n# Investigates failed CI workflows and opens diagnostic issues\n#\n# MAINTENANCE NOTE: after running `gh aw compile` with gh-aw v0.61.0, verify\n# that the `actions/github-script` SHA in the generated .lock.yml stays pinned\n# to v9.0.0 (`3a2844b7e9c422d3c10d287c895573f7108da1b3`). v0.61.0's bundled\n# scaffolding emits the older v8 SHA and would silently revert PR #244. See\n# PR #252 for context.\n\non:\n  workflow_run:\n    workflows: [\"CI\"]\n    types: [completed]\n    branches: [main, 'release/**']\n  workflow_dispatch:\n  roles: [write]\n\nengine:\n  id: copilot\n\npermissions:\n  contents: read\n  actions: read\n  issues: read\n\nnetwork:\n  allowed:\n    - github\n\ntools:\n  github:\n    lockdown: false\n    toolsets: [issues, actions]\n  fetch:\n    allowed: []\n\nsafe-outputs:\n  noop:\n    report-as-issue: false\n  report-failure-as-issue: false\n  create-issue:\n    max: 1\n  add-labels:\n    allowed: [ci-failure, flaky-test, build-failure, dependency-issue, needs-maintainer]\n  add-comment: null\n  create-pull-request: null\n\n",
+    "task_description": null,
+    "ghawh": {
+      "source_markdown_file_snapshot_id": 1065,
+      "source_markdown_file_version_id": 1065,
+      "lock_file_snapshot_id": 1065
+    }
+  },
+  "extraction_source": "billing/dataset",
+  "extraction_commit": "08e1a1b1",
+  "runs": [
+    {
+      "run_id": 40672475065,
+      "run_attempt": 1,
+      "event": "workflow_run",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-28T10:29:03Z",
+      "html_url": "https://github.com/microsoft/security-devops-action/actions/runs/40672475065",
+      "agent_ran": true,
+      "agent_conclusion": "failure",
+      "model": null,
+      "engine": "copilot",
+      "engine_model": null,
+      "task_description": null,
+      "task_category": "Issues/PR",
+      "task_category_doubtful": false,
+      "run_started_at": "2026-10-28T10:29:03Z",
+      "updated_at": "2026-10-28T10:31:46Z",
+      "head_branch": "main",
+      "head_sha": "9fe580e3cbc6c40cc75ffa96061ea94fcdbcf0d8",
+      "run_duration_ms_github": 163000.0,
+      "aic_is_null": false,
+      "billing": {
+        "agent": {
+          "aic": 0.0,
+          "aic_usd": 0.0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "cache_read_tokens": null,
+          "cache_write_tokens": null,
+          "reasoning_tokens": null,
+          "ai_request_count": null,
+          "models": null,
+          "aic_from_records": null,
+          "provenance": "gh aw logs json .aic"
+        },
+        "github_actions": {
+          "vm_seconds": 114.0,
+          "ceil_minutes": 5.0,
+          "cost_usd_notional": 0.014,
+          "cost_usd_actual": 0.0,
+          "runner_skus": [
+            "actions_linux",
+            "actions_linux_slim"
+          ],
+          "billable_by_os": {
+            "UBUNTU": {
+              "total_ms": 0,
+              "jobs": 5
+            }
+          }
+        }
+      },
+      "estimated_total_cost_usd": 0.014,
+      "agent_job": {
+        "job_id": 122762821264,
+        "job_name": "agent",
+        "status": "completed",
+        "conclusion": "failure",
+        "started_at": "2026-10-28T10:29:58Z",
+        "completed_at": "2026-10-28T10:30:58Z",
+        "duration_seconds": 60.0,
+        "duration_minutes": 1.0,
+        "runner_name": "GitHub Actions 1071355347",
+        "runner_labels_raw": "[\"ubuntu-latest\"]",
+        "runner_sku": "actions_linux",
+        "rate_usd_per_min": 0.006,
+        "ceil_minutes": 1.0,
+        "actions_cost_usd_notional": 0.006,
+        "model": null
+      },
+      "jobs": [
+        {
+          "job_id": 122762478303,
+          "job_name": "pre_activation",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-10-28T10:29:14Z",
+          "completed_at": "2026-10-28T10:29:29Z",
+          "duration_seconds": 15.0,
+          "duration_minutes": 1.0,
+          "runner_name": "GitHub Actions 1071355241",
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 1.0,
+          "actions_cost_usd_notional": 0.002,
+          "model": null
+        },
+        {
+          "job_id": 122762663652,
+          "job_name": "activation",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-10-28T10:29:39Z",
+          "completed_at": "2026-10-28T10:29:50Z",
+          "duration_seconds": 11.0,
+          "duration_minutes": 1.0,
+          "runner_name": "GitHub Actions 1071355310",
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 1.0,
+          "actions_cost_usd_notional": 0.002,
+          "model": null
+        },
+        {
+          "job_id": 122762821264,
+          "job_name": "agent",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-10-28T10:29:58Z",
+          "completed_at": "2026-10-28T10:30:58Z",
+          "duration_seconds": 60.0,
+          "duration_minutes": 1.0,
+          "runner_name": "GitHub Actions 1071355347",
+          "runner_labels_raw": "[\"ubuntu-latest\"]",
+          "runner_sku": "actions_linux",
+          "rate_usd_per_min": 0.006,
+          "ceil_minutes": 1.0,
+          "actions_cost_usd_notional": 0.006,
+          "model": null
+        },
+        {
+          "job_id": 122763327833,
+          "job_name": "safe_outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-10-28T10:31:05Z",
+          "completed_at": "2026-10-28T10:31:17Z",
+          "duration_seconds": 12.0,
+          "duration_minutes": 1.0,
+          "runner_name": "GitHub Actions 1071355586",
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 1.0,
+          "actions_cost_usd_notional": 0.002,
+          "model": null
+        },
+        {
+          "job_id": 122763480475,
+          "job_name": "conclusion",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-10-28T10:31:29Z",
+          "completed_at": "2026-10-28T10:31:45Z",
+          "duration_seconds": 16.0,
+          "duration_minutes": 1.0,
+          "runner_name": "GitHub Actions 1071355707",
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 1.0,
+          "actions_cost_usd_notional": 0.002,
+          "model": null
+        }
+      ]
+    }
+  ]
+}

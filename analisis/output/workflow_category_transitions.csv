@@ -1,0 +1,25 @@
+historical_category,task_category,n_identified,n_analytical
+Código,Dependencias y versiones,3,3
+Código,Diseño y revisión de código,3,2
+Código,Documentación,4,4
+Código,Gestión de issues y PR,1,0
+Código,Mantenimiento de código,4,4
+Código,Pruebas y diagnóstico,4,3
+Código,Seguridad,4,2
+Documentación,Documentación,13,12
+Documentación,Pruebas y diagnóstico,1,1
+Issues/PR,Asistencia general,18,16
+Issues/PR,Dependencias y versiones,5,4
+Issues/PR,Diseño y revisión de código,7,5
+Issues/PR,Documentación,3,3
+Issues/PR,Gestión de issues y PR,25,23
+Issues/PR,Información insuficiente,1,1
+Issues/PR,Mantenimiento de código,2,2
+Issues/PR,Monitoreo e informes,2,2
+Issues/PR,Otros,1,0
+Issues/PR,Pruebas y diagnóstico,12,6
+Issues/PR,Seguridad,1,1
+Mantenimiento/Otros,Dependencias y versiones,4,2
+Mantenimiento/Otros,Mantenimiento de código,2,2
+Mantenimiento/Otros,Monitoreo e informes,8,8
+Mantenimiento/Otros,Pruebas y diagnóstico,1,1

@@ -1,0 +1,5 @@
+top,n_repos,sum_usd,pct_total_cost,repos
+1,1,12160.672000000002,90.7536244258131,czlonkowski/n8n-mcp
+2,2,12348.192750400001,92.15306910731165,czlonkowski/n8n-mcp|mono/SkiaSharp
+5,5,12588.735902650002,93.94821356129394,czlonkowski/n8n-mcp|mono/SkiaSharp|shanselman/winget-tui|Azure/typespec-azure|elastic/elastic-docs-skills
+10,10,12849.120261900001,95.89143054352407,czlonkowski/n8n-mcp|mono/SkiaSharp|shanselman/winget-tui|Azure/typespec-azure|elastic/elastic-docs-skills|asizikov-demos/copilot-user-level-statistics-viewer|vaadin/flow|adoptium/containers|dotnet/skills|microsoft/apm

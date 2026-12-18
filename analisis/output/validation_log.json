@@ -1,0 +1,462 @@
+[
+  {
+    "check": "run_id_unique",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "extraction_commit",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "finite_nonnegative_costs",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "historical_anomaly_formula",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "cost_components",
+    "status": "passed",
+    "detail": "tolerancia absoluta 1e-08 USD por run"
+  },
+  {
+    "check": "unknown_inference_preserved",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "coverage_partition",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "all_count_and_workflow_counts",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "principal_from_all",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "known_actions_requires_priced_job_evidence",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "frozen_categories_match_runs",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "active_classification_coverage",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "classification_sample_membership",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "unique_category_per_execution",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "aic_audit_partitions",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "duration_jobs_reconcile",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "sensitivity_partition",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "ccdf_frequencies",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "ccdf_endpoints",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "ccdf_maximum_in_png",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "repo_cost_and_counts_reconcile",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "repo_interval_partition",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "composition_percent_total/principal_con_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "categories_reconcile/principal_con_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "rq3_category_coverage",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "category_boxplot_maximum",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "rq3_total_from_all_runs",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "conclusions_reconcile/principal_con_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "composition_percent_total/sensibilidad_sin_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "categories_reconcile/sensibilidad_sin_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "conclusions_reconcile/sensibilidad_sin_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "stable_artifact_ids",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "artifact_sources_and_files",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "figure_metadata",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "paper_figure_layout/fig:tarea",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "paper_figure_layout/fig:ccdf",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "paper_figure_layout/fig:comp",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "article_table_labels",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "tables_match_csv",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/coverage.csv/Repositorios GHAW-H",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/coverage.csv/Workflows identificados en GHAW-H",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/coverage.csv/Repositorios con workflow seleccionado",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/coverage.csv/Repositorios sin workflow seleccionado",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/coverage.csv/Workflows seleccionados sin runs",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/coverage.csv/Repositorios con runs según índice",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/coverage.csv/Runs registrados en índice",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/coverage.csv/Runs con AIC nulo en consolidado",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/coverage.csv/Repositorios en la muestra principal",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/coverage.csv/Marca histórica de duración en principal",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq1_summary.csv/principal_con_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq1_summary.csv/sensibilidad_sin_outliers",
+    "status": "skipped",
+    "detail": "fuera del alcance de esta ejecución"
+  },
+  {
+    "check": "regression/rq1_summary.csv/principal_con_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq1_repo_summary.csv/",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq1_cost_thresholds.csv/<=/1",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq1_cost_thresholds.csv/>/100",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq1_repo_thresholds.csv/<=/10",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq1_repo_thresholds.csv/>/100",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq2_summary.csv/principal_con_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq2_summary.csv/sensibilidad_sin_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/historical_categories/rq3_summary.csv/principal_con_outliers/Documentación",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/historical_categories/rq3_summary.csv/principal_con_outliers/Issues/PR",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/historical_categories/rq3_summary.csv/principal_con_outliers/Código",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/historical_categories/rq3_summary.csv/principal_con_outliers/Mantenimiento/Otros",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_numeric.csv/actions_vm_seconds",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_numeric.csv/output_tokens",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_numeric.csv/cache_read_tokens",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_numeric.csv/ai_request_count",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_numeric.csv/run_duration_ms_github",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_numeric.csv/cache_write_tokens",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_numeric.csv/jobs_count",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_numeric.csv/input_tokens",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_numeric.csv/failed_jobs_count",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq5_summary.csv/principal_con_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq5_summary.csv/sensibilidad_sin_outliers",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq5_by_conclusion.csv/principal_con_outliers/success",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq5_by_conclusion.csv/principal_con_outliers/failure",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq5_by_conclusion.csv/principal_con_outliers/cancelled",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/audit_aic_summary.csv/zero_recorded/False",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/audit_aic_summary.csv/zero_recorded/True/False",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/audit_aic_summary.csv/zero_with_usage/True/True",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/audit_aic_summary.csv/positive_recorded",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/audit_duration_summary.csv/Participación en el costo registrado (principal)",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/historical_categories/rq3_summary.csv/sensibilidad_sin_outliers/Issues/PR",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_spearman_sin_outliers.csv/actions_vm_seconds",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_spearman_sin_outliers.csv/output_tokens",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_spearman_sin_outliers.csv/cache_read_tokens",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_spearman_sin_outliers.csv/ai_request_count",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_spearman_sin_outliers.csv/run_duration_ms_github",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_spearman_sin_outliers.csv/cache_write_tokens",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_spearman_sin_outliers.csv/jobs_count",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_spearman_sin_outliers.csv/input_tokens",
+    "status": "passed",
+    "detail": ""
+  },
+  {
+    "check": "regression/rq4_spearman_sin_outliers.csv/failed_jobs_count",
+    "status": "passed",
+    "detail": ""
+  }
+]

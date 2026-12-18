@@ -1,0 +1,497 @@
+repo_full_name,workflow_name,workflow_path,github_workflow_id,runs_in_window,task_category,confidence,doubtful,reason,source,safe_outputs,task_description,category_scores
+Activiti/activiti-cloud,supply-chain-review,.github/workflows/supply-chain-review.md,285539717,100,Código,media,False,clasificación por palabras clave,body+safe_outputs,"[""add-comment"", ""add-labels"", ""submit-pull-request-review""]",,"{""Documentación"": 0.0, ""Issues/PR"": 8.5, ""Código"": 9.5, ""Mantenimiento/Otros"": 1.5}"
+Alfresco/alfresco-build-tools,supply-chain-review,.github/workflows/supply-chain-review.md,284245050,100,Código,media,False,clasificación por palabras clave,body+safe_outputs,"[""add-comment"", ""add-labels"", ""submit-pull-request-review""]",,"{""Documentación"": 0.0, ""Issues/PR"": 8.5, ""Código"": 9.5, ""Mantenimiento/Otros"": 1.5}"
+Alfresco/alfresco-ng2-components,supply-chain-review,.github/workflows/supply-chain-review.md,285539566,100,Código,media,False,clasificación por palabras clave,body+safe_outputs,"[""add-comment"", ""add-labels"", ""submit-pull-request-review""]",,"{""Documentación"": 0.0, ""Issues/PR"": 8.5, ""Código"": 9.5, ""Mantenimiento/Otros"": 1.5}"
+AndreaGriffiths11/IssueCrush,daily-repo-status,.github/workflows/daily-repo-status.md,234463276,90,Mantenimiento/Otros,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue""]","This workflow creates daily repo status reports. It gathers recent repository
+activity (issues, PRs, discussions, releases, code changes) and generates
+engaging GitHub issues with productivity insights, community highlights,
+and project recommendations.","{""Documentación"": 0.0, ""Issues/PR"": 7.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 9.5}"
+Azure-Samples/octocat-supply,Auto Analyze Build Failures,.github/workflows/auto-analyze-failures.md,242232543,100,Issues/PR,media,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue"", ""assign-to-agent"", ""noop""]",Analyze failed workflow runs and open remediation issues when needed.,"{""Documentación"": 0.0, ""Issues/PR"": 6.0, ""Código"": 5.0, ""Mantenimiento/Otros"": 2.5}"
+Azure/LogicAppsUX,daily-repo-status,.github/workflows/daily-repo-status.md,238141138,90,Mantenimiento/Otros,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue""]","This workflow creates daily repo status reports. It gathers recent repository
+activity (issues, PRs, discussions, releases, code changes) and generates
+engaging GitHub issues with productivity insights, community highlights,
+and project recommendations.","{""Documentación"": 0.0, ""Issues/PR"": 7.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 9.5}"
+Azure/azure-dev,Extension PR Labeler,.github/workflows/extension-pr-labeler.md,280394047,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-labels""]",Labels PRs that touch azd extension folders with matching ext-* labels.,"{""Documentación"": 2.0, ""Issues/PR"": 9.0, ""Código"": 3.5, ""Mantenimiento/Otros"": 2.0}"
+Azure/azure-sdk-for-go,issue-triage,.github/workflows/issue-triage.md,263799986,61,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""report-failure-as-issue"", ""add-labels"", ""remove-labels"", ""add-comment"", ""assign-to-user"", ""close-issue"", ""noop"", ""jobs""]","Intelligent issue triage assistant that processes new issues
+Analyzes issue content, evaluates whether the author is a customer,
+predicts labels, looks up owners from CODEOWNERS, and provides
+analysis notes including debugging strategies and resource links
+Implements the initial issue triage rules for the Azure SDK for Go repository","{""Documentación"": 0.0, ""Issues/PR"": 22.0, ""Código"": 5.5, ""Mantenimiento/Otros"": 3.5}"
+Azure/azure-sdk-for-js,agent-observability,.github/workflows/agent-observability.md,296487007,1,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""mentions"", ""allowed-github-references"", ""add-comment""]","Weekly agent observability report for this repository. Posts a
+structured comment on a long-lived tracking issue (its number is set
+in the add-comment safe-output below). Measures Tier 1 (leading
+indicators) from the AI-Forward Starter Kit plus Copilot Code Review
+reaction quality. Follows the gh-aw DataOps pattern: all data is
+gathered by an authenticated shell step (zero AI tokens,
+deterministic), and the agent only reads the pre-computed JSON and
+writes the narrative.","{""Documentación"": 3.0, ""Issues/PR"": 12.5, ""Código"": 2.5, ""Mantenimiento/Otros"": 4.5}"
+Azure/azure-sdk-for-net,issue-triage,.github/workflows/issue-triage.md,244239395,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""report-failure-as-issue"", ""add-labels"", ""remove-labels"", ""add-comment"", ""assign-to-user"", ""close-issue"", ""noop"", ""jobs""]","Intelligent issue triage assistant that processes new issues
+Analyzes issue content, evaluates whether the author is a customer,
+predicts labels, looks up owners from CODEOWNERS, and provides
+analysis notes including debugging strategies and resource links
+Implements the initial issue triage rules for the Azure SDK repository","{""Documentación"": 0.0, ""Issues/PR"": 22.0, ""Código"": 5.5, ""Mantenimiento/Otros"": 3.5}"
+Azure/azure-sdk-for-python,doc-consistency-check,.github/workflows/doc-consistency-check.md,267410630,15,Documentación,media,True,empate entre Documentación y Código,description+safe_outputs,"[""create-pull-request""]",Review documentation for inconsistencies with source code and create a PR with fixes,"{""Documentación"": 8.5, ""Issues/PR"": 7.5, ""Código"": 8.5, ""Mantenimiento/Otros"": 1.5}"
+Azure/azure-sdk-for-rust,issue-triage,.github/workflows/issue-triage.md,243914030,100,Issues/PR,alta,False,clasificación por palabras clave,description,[],"Intelligent issue triage assistant that processes new issues.
+Analyzes issue content, evaluates whether the author is an external customer,
+predicts category and service labels, looks up owners from CODEOWNERS, and
+posts an analysis comment. Implements the initial issue triage rules for the
+Azure SDK for Rust repository.","{""Documentación"": 0.0, ""Issues/PR"": 20.0, ""Código"": 6.5, ""Mantenimiento/Otros"": 3.0}"
+Azure/git-ape,daily-repo-status,.github/workflows/daily-repo-status.md,271944193,92,Mantenimiento/Otros,alta,False,clasificación por palabras clave,description+safe_outputs,"[""mentions"", ""allowed-github-references"", ""create-issue""]","This workflow creates daily repo status reports. It gathers recent repository
+activity (issues, PRs, discussions, releases, code changes) and generates
+engaging GitHub issues with productivity insights, community highlights,
+and project recommendations.","{""Documentación"": 0.0, ""Issues/PR"": 7.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 9.5}"
+Azure/typespec-azure,doc-update,.github/workflows/doc-update.md,253685697,28,Documentación,media,True,empate entre Documentación y Código,body+safe_outputs,"[""noop"", ""create-pull-request""]",,"{""Documentación"": 3.5, ""Issues/PR"": 0.5, ""Código"": 3.5, ""Mantenimiento/Otros"": 2.0}"
+CliMA/ClimaAtmos.jl,Pull Request Review,.github/workflows/pr-review.md,277038627,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""noop"", ""create-pull-request-review-comment"", ""submit-pull-request-review""]",Review pull requests on demand when a maintainer requests /agent_review in a PR comment or review comment.,"{""Documentación"": 1.0, ""Issues/PR"": 15.5, ""Código"": 5.5, ""Mantenimiento/Otros"": 1.0}"
+CommunityToolkit/Aspire,aspire-upgrade,.github/workflows/aspire-upgrade.md,245414729,1,Código,alta,False,clasificación por palabras clave,body,[],,"{""Documentación"": 0.0, ""Issues/PR"": 0.0, ""Código"": 6.0, ""Mantenimiento/Otros"": 1.5}"
+DanWahlin/github-azure-agentic-journeys,journey-e2e-test,.github/workflows/journey-e2e-test.md,259544315,65,Issues/PR,media,True,empate entre Issues/PR y Código,description+safe_outputs,"[""threat-detection"", ""create-issue"", ""add-comment""]","End-to-end test harness that deploys one selected journey to Azure, verifies, screenshots, and tears down.","{""Documentación"": 0.0, ""Issues/PR"": 4.0, ""Código"": 4.0, ""Mantenimiento/Otros"": 2.0}"
+DevExpGbb/gh-devlake,Documentation Sync,.github/workflows/docs-sync.md,244865478,61,Documentación,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request""]","Identifies documentation files that are out of sync with recent code changes
+and opens a pull request with the necessary updates.","{""Documentación"": 9.0, ""Issues/PR"": 4.5, ""Código"": 7.0, ""Mantenimiento/Otros"": 6.0}"
+GuyKh/iec-custom-component,Issue Duplicate Finder,.github/workflows/issue-duplicate-finder.md,234579154,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""noop""]",Automatically detects duplicate issues when created and suggests actions,"{""Documentación"": 0.0, ""Issues/PR"": 13.0, ""Código"": 0.0, ""Mantenimiento/Otros"": 1.5}"
+Josverl/micropython-stubs,quality-issue-triage,.github/workflows/quality-issue-triage.md,273885257,8,Issues/PR,alta,False,clasificación por palabras clave,body+safe_outputs,"[""add-comment"", ""add-labels"", ""create-issue"", ""link-sub-issue""]",,"{""Documentación"": 1.5, ""Issues/PR"": 15.0, ""Código"": 0.5, ""Mantenimiento/Otros"": 0.5}"
+Keboo/DotnetTemplates,Update Dependencies,.github/workflows/update-dependencies.md,257220017,3,Código,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request""]","Weekly automated dependency updates for NuGet packages, GitHub Actions, and pnpm packages","{""Documentación"": 0.0, ""Issues/PR"": 1.0, ""Código"": 7.5, ""Mantenimiento/Otros"": 2.0}"
+Kong/kongctl,Benchmark Regression Analysis,.github/workflows/benchmark-regression-analysis.md,270345063,50,Issues/PR,media,False,clasificación por palabras clave,description+safe_outputs,"[""mentions"", ""allowed-github-references"", ""noop"", ""add-comment""]","Analyzes declarative benchmark regression data and adds a human-readable
+explanation with action items to the rolling benchmark regression issue.","{""Documentación"": 0.0, ""Issues/PR"": 6.0, ""Código"": 1.0, ""Mantenimiento/Otros"": 4.5}"
+MoiraeSoftware/Myriad,q,.github/workflows/q.md,238609970,22,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""create-pull-request""]","Intelligent assistant that answers questions, analyzes repositories, and can create PRs for workflow optimizations.
+An expert system that improves, optimizes, and fixes agentic workflows by investigating performance,
+identifying missing tools, and detecting inefficiencies.","{""Documentación"": 0.0, ""Issues/PR"": 8.5, ""Código"": 5.0, ""Mantenimiento/Otros"": 2.0}"
+PowerShell/vscode-powershell,issue-comment-handler,.github/workflows/issue-comment-handler.md,298416273,32,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-labels"", ""remove-labels"", ""add-comment"", ""close-issue""]","Issue comment handler for the PowerShell/vscode-powershell repository. When someone
+comments on an issue labeled ""Needs: Author Feedback"", judges whether they actually
+provided the requested information. If the issue author has responded with substance
+(not just ""any update?""), moves the issue back to the Needs: Triage queue so
+maintainers can act on it. Otherwise leaves it in the feedback-waiting state.","{""Documentación"": 0.0, ""Issues/PR"": 20.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 3.0}"
+SatelliteQE/broker,wiki-sync,.github/workflows/wiki-sync.md,263328937,12,Documentación,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue"", ""jobs""]","Analyzes recent commits to master for documentation-relevant changes
+and either reports proposed wiki updates as a GitHub issue (default)
+or applies them directly to the SatelliteQE/broker wiki (when apply=true).","{""Documentación"": 11.5, ""Issues/PR"": 6.0, ""Código"": 1.0, ""Mantenimiento/Otros"": 4.5}"
+Shazwazza/Articulate,efficiency-improver,.github/workflows/efficiency-improver.md,283058647,72,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue""]","A green-software-focused repository assistant that runs regularly (daily by default) to identify and implement
+energy efficiency improvements. Its north-star KPI is reducing the energy consumption and
+computational footprint of the codebase. Always methodical, measurement-driven, and mindful of trade-offs.","{""Documentación"": 0.5, ""Issues/PR"": 9.0, ""Código"": 7.0, ""Mantenimiento/Otros"": 1.5}"
+WordPress/grunt-patch-wordpress,dependabot-pr-review,.github/workflows/dependabot-pr-review.md,284621502,64,Mantenimiento/Otros,media,False,clasificación por palabras clave,description,[],Workflow that analyzes Dependabot pull requests and provides feedback.,"{""Documentación"": 0.5, ""Issues/PR"": 5.5, ""Código"": 2.0, ""Mantenimiento/Otros"": 7.0}"
+YousefHadder/markdown-plus.nvim,Code Simplifier,.github/workflows/code-simplifier.md,242800660,16,Código,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request"", ""noop""]","Analyzes recently modified code for simplification opportunities and performs semantic function analysis to detect duplicates, outliers, and misplaced functions — creates pull requests with improvements","{""Documentación"": 0.0, ""Issues/PR"": 4.0, ""Código"": 8.0, ""Mantenimiento/Otros"": 1.0}"
+ZSWatch/ZSWatch,docs-pr-analyze,.github/workflows/docs-pr-analyze.md,235806931,50,Documentación,media,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request""]",Analyze merged PR code changes and open a PR with documentation updates,"{""Documentación"": 7.0, ""Issues/PR"": 4.0, ""Código"": 6.5, ""Mantenimiento/Otros"": 1.5}"
+adoptium/api.adoptium.net,production-branch-checker,.github/workflows/production-branch-checker.md,286820749,100,Issues/PR,alta,False,clasificación por palabras clave,body+safe_outputs,"[""add-comment"", ""allowed-domains""]",,"{""Documentación"": 0.0, ""Issues/PR"": 5.5, ""Código"": 1.5, ""Mantenimiento/Otros"": 1.5}"
+adoptium/containers,dockerfile-readiness,.github/workflows/dockerfile-readiness.md,265709548,81,Issues/PR,media,False,clasificación por palabras clave,body+safe_outputs,"[""add-comment"", ""noop""]",,"{""Documentación"": 0.0, ""Issues/PR"": 3.5, ""Código"": 1.5, ""Mantenimiento/Otros"": 3.0}"
+advanced-security/advanced-security-material,codeql-version-tracker,.github/workflows/codeql-version-tracker.md,264304932,20,Mantenimiento/Otros,media,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request""]",Weekly tracker that maps CodeQL bundle versions to language-specific query and library pack versions across all supported languages,"{""Documentación"": 0.0, ""Issues/PR"": 0.0, ""Código"": 2.0, ""Mantenimiento/Otros"": 2.5}"
+anweiss/cddl,ci-doctor,.github/workflows/ci-doctor.md,257013870,3,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue"", ""add-comment"", ""update-issue"", ""noop"", ""messages""]","Investigates failed CI workflows to identify root causes and patterns, creating issues with diagnostic information","{""Documentación"": 0.0, ""Issues/PR"": 9.5, ""Código"": 0.5, ""Mantenimiento/Otros"": 1.0}"
+apache/cloudstack,Daily Issue Triage,.github/workflows/daily-issue-triage.md,297795967,66,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-labels"", ""add-comment""]","Scheduled daily triage that processes untriaged CloudStack issues in batches.
+Detects duplicates, filters spam, and assigns CloudStack-specific labels
+(type:*, component:*, Severity:*, status:*), then posts a structured triage report.","{""Documentación"": 0.0, ""Issues/PR"": 21.0, ""Código"": 2.0, ""Mantenimiento/Otros"": 6.5}"
+apolloconfig/apollo,Apollo Issue Triage,.github/workflows/issue-triage.md,232581031,19,Issues/PR,alta,False,clasificación por palabras clave,body+safe_outputs,"[""add-labels"", ""add-comment"", ""mentions""]",,"{""Documentación"": 0.0, ""Issues/PR"": 14.5, ""Código"": 5.5, ""Mantenimiento/Otros"": 2.5}"
+asizikov-demos/copilot-user-level-statistics-viewer,code-duplication-scan,.github/workflows/code-duplication-scan.md,269931698,14,Código,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue""]",Weekly and manual code duplication audit for the user-level metrics viewer.,"{""Documentación"": 1.0, ""Issues/PR"": 4.0, ""Código"": 6.0, ""Mantenimiento/Otros"": 4.0}"
+baizhiheizi/quill,repo-assist,.github/workflows/repo-assist.md,291025119,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""report-failure-as-issue"", ""add-comment"", ""add-labels"", ""create-issue"", ""create-pull-request"", ""messages"", ""push-to-pull-request-branch"", ""remove-labels"", ""update-issue""]","A friendly repository assistant that runs regularly (twice a day by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+bob-collective/bob,openapi-docs-sync,.github/workflows/openapi-docs-sync.md,251770549,5,Documentación,media,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request"", ""noop"", ""missing-tool""]",Review merged OpenAPI spec changes and open a PR with relevant docs updates.,"{""Documentación"": 7.5, ""Issues/PR"": 6.5, ""Código"": 5.5, ""Mantenimiento/Otros"": 4.5}"
+brunoborges/jairosvg,effort-labeler,.github/workflows/effort-labeler.md,241790991,28,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-labels"", ""add-comment""]",Automatically estimate implementation effort for new issues and label them accordingly.,"{""Documentación"": 0.0, ""Issues/PR"": 11.0, ""Código"": 2.5, ""Mantenimiento/Otros"": 0.0}"
+carlkidcrypto/ezsnmp,Update Changelog,.github/workflows/auto_change_log.md,249919537,9,Documentación,media,True,empate entre Documentación y Código,body+safe_outputs,"[""create-pull-request""]",,"{""Documentación"": 2.0, ""Issues/PR"": 0.5, ""Código"": 2.0, ""Mantenimiento/Otros"": 2.0}"
+clash-verge-rev/clash-verge-rev,pr-ai-slop-review,.github/workflows/pr-ai-slop-review.md,247549625,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""report-failure-as-issue"", ""mentions"", ""allowed-github-references"", ""add-labels"", ""remove-labels"", ""add-comment""]","Reviews incoming pull requests for missing issue linkage and high-confidence
+signs of one-shot AI-generated changes, then posts a maintainer-focused
+comment when the risk is high enough to warrant follow-up.","{""Documentación"": 0.5, ""Issues/PR"": 19.0, ""Código"": 2.5, ""Mantenimiento/Otros"": 1.5}"
+czlonkowski/n8n-mcp,issue-triage,.github/workflows/issue-triage.md,267133620,55,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""environment"", ""report-failure-as-issue"", ""add-labels"", ""add-comment"", ""noop"", ""missing-tool"", ""report-incomplete"", ""missing-data""]","Intelligent issue triage assistant that processes new and reopened issues.
+Analyzes issue content, selects appropriate labels, detects spam, gathers context
+from similar issues, and provides analysis notes including debugging strategies,
+reproduction steps, and resource links. Helps maintainers quickly understand and
+prioritize incoming issues.","{""Documentación"": 0.0, ""Issues/PR"": 22.0, ""Código"": 2.5, ""Mantenimiento/Otros"": 4.0}"
+dgreif/ring,issue-triage,.github/workflows/issue-triage.md,290324435,26,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""add-labels"", ""close-issue""]","Initial triage for newly opened issues. Uses Copilot to assess the issue,
+match it against documented categories, and take the best action: point the
+author to the relevant wiki page and close documented setup/network/runtime
+issues, ask for device data on new-device requests (without closing), or leave
+the issue for a human maintainer when it looks like a real bug or is unclear.","{""Documentación"": 4.5, ""Issues/PR"": 19.0, ""Código"": 2.5, ""Mantenimiento/Otros"": 1.0}"
+dorlugasigal/TermBeam,scorecard-monitor,.github/workflows/scorecard-monitor.md,252287126,13,Issues/PR,alta,False,clasificación por palabras clave,body+safe_outputs,"[""create-issue"", ""close-issue"", ""add-labels"", ""update-issue""]",,"{""Documentación"": 1.0, ""Issues/PR"": 11.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 3.5}"
+dotnet/SqlClient,issue-triage,.github/workflows/issue-triage.md,275633111,100,Issues/PR,alta,False,clasificación por palabras clave,body+safe_outputs,"[""add-comment"", ""add-labels"", ""remove-labels"", ""noop""]",,"{""Documentación"": 0.0, ""Issues/PR"": 13.0, ""Código"": 0.0, ""Mantenimiento/Otros"": 0.5}"
+dotnet/android,android-reviewer,.github/workflows/android-reviewer.md,262524252,100,Issues/PR,media,False,clasificación por palabras clave,body+safe_outputs,"[""github-token"", ""create-pull-request-review-comment"", ""submit-pull-request-review""]",,"{""Documentación"": 0.0, ""Issues/PR"": 6.5, ""Código"": 6.0, ""Mantenimiento/Otros"": 1.5}"
+dotnet/fsharp,agentic-state-machine,.github/workflows/agentic-state-machine.md,275219501,14,Código,media,False,clasificación por palabras clave,description+safe_outputs,"[""noop"", ""create-pull-request""]","Reads all agentic workflow .md files in this repo, extracts the
+state machine they define, renders Mermaid diagrams + tables in
+.github/docs/state-machine.md. Weekly. Opens PR if changed.","{""Documentación"": 3.0, ""Issues/PR"": 2.0, ""Código"": 4.0, ""Mantenimiento/Otros"": 2.5}"
+dotnet/maintenance-packages,version-maintenance,.github/workflows/version-maintenance.md,243712305,30,Mantenimiento/Otros,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request"", ""noop""]","Daily scan of source projects under src/ to apply post-servicing version
+maintenance: update PackageValidationBaselineVersion to the latest NuGet
+release, reset IsPackable to false, and increment VersionPrefix and
+AssemblyVersion patch numbers.  Creates a pull request with any changes.","{""Documentación"": 0.0, ""Issues/PR"": 4.0, ""Código"": 6.0, ""Mantenimiento/Otros"": 12.0}"
+dotnet/maui,agentic-labeler,.github/workflows/agentic-labeler.md,274815138,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-labels"", ""noop"", ""missing-tool"", ""report-incomplete"", ""report-failure-as-issue""]","Agentic labeler for issues and pull requests. Applies `area-*` and
+`platform/*` labels ONLY, based on technical content and (for PRs)
+platform-specific file paths. Does NOT apply triage, status, priority,
+type, severity, partner, regression, or any other label families — those
+remain the responsibility of human triagers.","{""Documentación"": 0.0, ""Issues/PR"": 18.5, ""Código"": 1.0, ""Mantenimiento/Otros"": 2.5}"
+dotnet/maui-labs,ai-docs-audit,.github/workflows/ai-docs-audit.md,261779206,13,Código,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request"", ""create-issue""]","Weekly audit of AI configuration files (AGENTS.md, copilot-instructions.md,
+instruction files) to keep them in sync with the actual codebase.
+Also audits itself for drift against the repo structure.","{""Documentación"": 2.0, ""Issues/PR"": 3.5, ""Código"": 7.5, ""Mantenimiento/Otros"": 4.0}"
+dotnet/msbuild,Close Stale Pull Requests,.github/workflows/close-stale-prs.agent.md,247351497,13,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""close-pull-request"", ""add-comment""]",Automatically warn about and close pull requests that have been open for more than 180 days with no recent activity.,"{""Documentación"": 0.0, ""Issues/PR"": 10.5, ""Código"": 0.0, ""Mantenimiento/Otros"": 2.0}"
+dotnet/runtime,breaking-change-doc,.github/workflows/breaking-change-doc.md,256007488,100,Issues/PR,media,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""noop""]","Generate breaking change documentation for merged PRs labeled
+needs-breaking-change-doc-created. Produces two markdown files
+(issue-draft.md and pr-comment.md) and optionally comments on the PR.","{""Documentación"": 11.0, ""Issues/PR"": 12.5, ""Código"": 0.0, ""Mantenimiento/Otros"": 0.5}"
+dotnet/skills,DevOps Daily Health Check,.github/workflows/devops-health-check.md,240169352,90,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue"", ""update-issue"", ""add-comment"", ""dispatch-workflow"", ""noop""]","Orchestrator workflow that collects repo infrastructure health signals
+daily (pipelines, CI/CD infrastructure, resource usage), computes a
+fingerprint-based diff against the previous run, updates a pinned health
+dashboard issue, and dispatches investigation workers for new
+critical/warning findings. Focused on pipeline, infrastructure, and
+resource usage health only — does not track individual skill quality or
+PR review status.","{""Documentación"": 0.0, ""Issues/PR"": 16.0, ""Código"": 0.5, ""Mantenimiento/Otros"": 11.5}"
+drasi-project/drasi-server,pr-correctness-reviewer,.github/workflows/pr-correctness-reviewer.md,289953631,12,Issues/PR,media,True,empate entre Issues/PR y Código,body+safe_outputs,"[""github-app"", ""create-pull-request-review-comment"", ""submit-pull-request-review""]",,"{""Documentación"": 1.0, ""Issues/PR"": 3.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 1.0}"
+duckduckgo/Android,android-maintenance-worker,.github/workflows/android-maintenance-worker.md,254540464,90,Mantenimiento/Otros,alta,False,clasificación por palabras clave,description+safe_outputs,"[""mentions"", ""allowed-github-references"", ""create-pull-request""]","This workflow runs the Android Maintenance Worker agent. It picks one maintenance
+task from the Android Agentic Maintenance Backlog in Asana, implements it on a
+feature branch, and opens a draft PR targeting develop.","{""Documentación"": 0.0, ""Issues/PR"": 3.5, ""Código"": 4.0, ""Mantenimiento/Otros"": 8.0}"
+elastic/elastic-docs-skills,skill-eval-test,.github/workflows/skill-eval-test.md,241918187,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment""]","Run eval test cases against skills changed in a PR. For each changed skill
+that has evals/evals.json, execute the test prompts with the skill and grade
+the outputs against expectations. Posts results as a PR comment.","{""Documentación"": 0.0, ""Issues/PR"": 6.5, ""Código"": 4.0, ""Mantenimiento/Otros"": 1.5}"
+elastic/elasticsearch-specification,Kibana type check analysis,.github/workflows/kibana-type-check-analysis.md,280451877,90,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue"", ""add-comment"", ""env""]","Fetch the latest kibana-type-checks Buildkite build, triage tsc errors, and open generator fix issues","{""Documentación"": 0.0, ""Issues/PR"": 12.0, ""Código"": 9.0, ""Mantenimiento/Otros"": 1.0}"
+elastic/kibana,Backlog Grooming Agent,.github/workflows/backlog-groom.md,279672395,100,Código,media,False,clasificación por palabras clave,description+safe_outputs,"[""report-failure-as-issue"", ""staged"", ""create-pull-request"", ""noop""]","Reacts to issues labeled `backlog-groom`, requests clarification when requirements
+are ambiguous, or implements a fix with a linked pull request.","{""Documentación"": 0.0, ""Issues/PR"": 6.5, ""Código"": 7.0, ""Mantenimiento/Otros"": 2.0}"
+elastic/terraform-provider-elasticstack,Change Factory Issue Intake,.github/workflows/change-factory-issue.md,266488445,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request"", ""add-comment"", ""noop""]","Reacts to trusted qualifying `change-factory` issue events, suppresses duplicate linked pull
+requests, and delegates OpenSpec proposal authoring to an agent that creates exactly one linked PR
+per issue.","{""Documentación"": 0.0, ""Issues/PR"": 12.5, ""Código"": 2.0, ""Mantenimiento/Otros"": 1.0}"
+erigontech/erigon,daily-repo-status,.github/workflows/daily-repo-status.md,234892569,23,Mantenimiento/Otros,alta,False,clasificación por palabras clave,description,[],"This workflow creates daily repo status reports. It gathers recent repository
+activity (issues, PRs, discussions, releases, code changes) and generates
+engaging GitHub issues with productivity insights, community highlights,
+and project recommendations.","{""Documentación"": 0.0, ""Issues/PR"": 5.0, ""Código"": 4.0, ""Mantenimiento/Otros"": 9.5}"
+evcc-io/evcc,triage-agent,.github/workflows/triage-agent.md,226435015,1,Issues/PR,alta,False,clasificación por palabras clave,body+safe_outputs,"[""add-labels"", ""add-comment""]",,"{""Documentación"": 1.5, ""Issues/PR"": 11.5, ""Código"": 2.5, ""Mantenimiento/Otros"": 0.5}"
+fable-compiler/Fable,repo-assist,.github/workflows/repo-assist.md,246093242,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""github-app"", ""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly to support contributors and maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 21.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+fable-compiler/Fable.Python,repo-assist,.github/workflows/repo-assist.md,261543775,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly to support contributors and maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves testing and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 21.5, ""Código"": 8.0, ""Mantenimiento/Otros"": 4.0}"
+fideus-labs/ngff-zarr,Daily Documentation Updater,.github/workflows/daily-doc-updater.md,240793040,52,Documentación,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request"", ""noop""]",Automatically reviews and updates documentation to ensure accuracy and completeness,"{""Documentación"": 6.5, ""Issues/PR"": 4.5, ""Código"": 3.0, ""Mantenimiento/Otros"": 1.0}"
+foxminchan/BookWorm,contribution-guidelines-checker,.github/workflows/contribution-guidelines-checker.md,233926804,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""threat-detection"", ""add-labels"", ""add-comment"", ""noop""]","Reviews incoming pull requests to verify they comply with the repository's
+contribution guidelines. Checks CONTRIBUTING.md and similar docs, then either
+labels the PR as ready or provides constructive feedback on what needs to be
+improved to meet the guidelines.","{""Documentación"": 4.5, ""Issues/PR"": 11.5, ""Código"": 5.0, ""Mantenimiento/Otros"": 2.5}"
+fslaborg/Deedle,repo-assist,.github/workflows/repo-assist.md,243347402,56,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly (twice a day by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+fslaborg/FSharp.Stats,repo-assist,.github/workflows/repo-assist.md,249939579,37,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly (twice a day by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+fsprojects/FSharp.Control.AsyncSeq,repo-assist,.github/workflows/repo-assist.md,236979238,40,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly (twice a day by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+fsprojects/FSharp.Control.TaskSeq,repo-assist,.github/workflows/repo-assist.md,242980748,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly (twice a day by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+fsprojects/FSharp.Formatting,repo-assist,.github/workflows/repo-assist.md,237113869,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly (twice a day by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+fsprojects/FSharp.TypeProviders.SDK,repo-assist,.github/workflows/repo-assist.md,238264352,21,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly (twice a day by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+fsprojects/FSharpx.Collections,repo-assist,.github/workflows/repo-assist.md,243283257,14,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly (twice a day by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+fsprojects/SwaggerProvider,repo-assist,.github/workflows/repo-assist.md,243352508,69,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly (weekly by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+fsprojects/fantomas,repo-assist,.github/workflows/repo-assist.md,237616407,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly (twice a day by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+getindata/kedro-vertexai,dependabot-fix,.github/workflows/dependabot-fix.md,248432997,6,Código,alta,False,clasificación por palabras clave,description+safe_outputs,"[""push-to-pull-request-branch"", ""add-comment""]","Analyzes and fixes failing CI checks on Dependabot pull requests.
+Checks out the PR branch, examines test failure logs, identifies root causes,
+implements fixes, and pushes corrections. Tracks fix attempts and gives up
+after 3 failed tries.","{""Documentación"": 5.5, ""Issues/PR"": 6.5, ""Código"": 10.5, ""Mantenimiento/Otros"": 8.0}"
+github/awesome-copilot,CLI for Beginners Content Sync,.github/workflows/cli-for-beginners-sync.md,251502016,13,Documentación,media,True,empate entre Documentación y Mantenimiento/Otros,description+safe_outputs,"[""create-pull-request""]",Weekly check for updates to github/copilot-cli-for-beginners. Opens a PR to keep the Learning Hub mirror aligned when substantive upstream course changes are detected.,"{""Documentación"": 3.5, ""Issues/PR"": 1.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 3.5}"
+github/copilot-sdk,release-changelog,.github/workflows/release-changelog.md,241066281,72,Documentación,media,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request"", ""update-release""]",Generates release notes from merged PRs/commits. Triggered by the publish workflow or manually via workflow_dispatch.,"{""Documentación"": 8.5, ""Issues/PR"": 0.5, ""Código"": 3.5, ""Mantenimiento/Otros"": 8.0}"
+github/gh-aw-actions,daily-runtime-threat-scan,.github/workflows/daily-runtime-threat-scan.md,275717685,100,Código,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue"", ""threat-detection""]",Daily Copilot-powered scan for suspicious runtime code that does not belong in gh-aw action runtimes,"{""Documentación"": 0.0, ""Issues/PR"": 2.0, ""Código"": 5.0, ""Mantenimiento/Otros"": 0.5}"
+githubnext/autoloop,autoloop,.github/workflows/autoloop.md,255676400,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""max-patch-size"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","An iterative optimization loop inspired by Karpathy's Autoresearch and Claude Code's /loop.
+Runs on a configurable schedule to autonomously improve a target artifact toward a measurable goal.
+Each iteration: reads the program definition, proposes a change, evaluates against a metric,
+and accepts or rejects the change.
+- User defines the optimization goal and evaluation criteria in a program.md file
+- Accepts changes only when they improve the metric (ratchet pattern)
+- Persists all state via repo-memory (human-readable, human-editable)
+- Commits accepted improvements to a long-running branch per program
+- Maintains a single draft PR per program that accumulates all accepted iterations","{""Documentación"": 0.0, ""Issues/PR"": 11.0, ""Código"": 5.0, ""Mantenimiento/Otros"": 2.5}"
+guitarrapc/githubactions-lab,monthly-oss-repo-status,.github/workflows/monthly-oss-repo-status.md,254735881,4,Mantenimiento/Otros,media,False,clasificación por palabras clave,body+safe_outputs,"[""create-issue""]",,"{""Documentación"": 0.0, ""Issues/PR"": 4.5, ""Código"": 1.0, ""Mantenimiento/Otros"": 6.0}"
+henrybravo/docker-sandbox-run-copilot,Check Copilot CLI Version,.github/workflows/check-copilot-version.md,245177956,64,Mantenimiento/Otros,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request""]",Check for new GitHub Copilot CLI releases and create a PR to update version references in this repository,"{""Documentación"": 1.5, ""Issues/PR"": 2.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 6.0}"
+home-assistant/core,check-requirements,.github/workflows/check-requirements.md,265477390,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""needs""]","Resolves the deterministic-stage artifact's NEEDS_AGENT checks for changed
+Python package requirements on PRs targeting the core repo, then posts the
+final review comment. Triggered by completion of the deterministic workflow.
+Reads the uploaded artifact from disk, replaces placeholders for any check
+whose status is `needs_agent`, and posts the merged comment using the PR
+number recorded inside the artifact itself. Each check kind has a dedicated
+instruction section below; if the artifact contains a check kind that does
+not have a section here, the agent fails hard rather than guess.","{""Documentación"": 0.0, ""Issues/PR"": 10.0, ""Código"": 4.0, ""Mantenimiento/Otros"": 5.0}"
+inference-sh/shadcn-registry,code-review,.github/workflows/code-review.md,279356904,4,Código,alta,False,clasificación por palabras clave,description+safe_outputs,"[""noop"", ""create-pull-request""]",AI code review on push to main,"{""Documentación"": 0.0, ""Issues/PR"": 4.0, ""Código"": 8.0, ""Mantenimiento/Otros"": 0.5}"
+influxdata/docs-v2,weekly-repo-status,.github/workflows/weekly-repo-status.md,253473595,12,Mantenimiento/Otros,alta,False,clasificación por palabras clave,description+safe_outputs,"[""mentions"", ""allowed-github-references"", ""create-issue""]","This workflow creates weekly repo status reports. It gathers recent repository
+activity (issues, PRs, discussions, releases, code changes) and generates
+engaging GitHub issues with productivity insights, community highlights,
+and project recommendations.","{""Documentación"": 0.0, ""Issues/PR"": 7.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 9.5}"
+jonathanpeppers/dotnes,dotnes-reviewer,.github/workflows/dotnes-reviewer.md,269686320,36,Código,alta,False,clasificación por palabras clave,body+safe_outputs,"[""create-pull-request-review-comment"", ""submit-pull-request-review""]",,"{""Documentación"": 0.0, ""Issues/PR"": 3.5, ""Código"": 7.5, ""Mantenimiento/Otros"": 1.0}"
+jurre/huebar,code-review,.github/workflows/code-review.md,234636238,53,Código,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request-review-comment"", ""submit-pull-request-review"", ""messages""]","Reviews pull requests against AGENTS.md guidelines for code quality, safety, and Swift best practices","{""Documentación"": 0.0, ""Issues/PR"": 6.0, ""Código"": 8.0, ""Mantenimiento/Otros"": 0.5}"
+kaito-project/aikit,daily-test-improver,.github/workflows/daily-test-improver.md,200730126,65,Issues/PR,media,True,empate entre Issues/PR y Código,body+safe_outputs,"[""create-discussion"", ""add-comment"", ""create-pull-request""]",,"{""Documentación"": 0.0, ""Issues/PR"": 6.0, ""Código"": 6.0, ""Mantenimiento/Otros"": 3.5}"
+licensee/licensee,repo-assist,.github/workflows/repo-assist.md,240315624,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""max-patch-size"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels"", ""report-failure-as-issue""]","A friendly repository assistant that runs daily to support contributors and maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Studies the codebase and proposes improvements via PRs
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Manages issue and PR labels for organization
+- Leaves release preparation to human maintainers and spends effort on other repository tasks
+- Welcomes new contributors with friendly onboarding
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 24.5, ""Código"": 7.0, ""Mantenimiento/Otros"": 6.0}"
+meteostat/meteostat,bug-reproducer,.github/workflows/bug-reproducer.md,234364722,5,Issues/PR,media,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""add-labels"", ""close-issue""]",Automatically reproduce bugs labeled with 'bug' and confirm or close them,"{""Documentación"": 0.0, ""Issues/PR"": 9.0, ""Código"": 8.0, ""Mantenimiento/Otros"": 1.5}"
+microsoft/AI-Engineering-Coach,issue-triage,.github/workflows/issue-triage.md,292396006,34,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-labels"", ""add-comment"", ""set-issue-type"", ""close-issue""]","Intelligent issue triage assistant that processes new and reopened issues.
+Analyzes issue content, detects spam and incomplete reports, selects appropriate
+labels, sets issue type, detects duplicates, and provides structured
+triage reports with debugging strategies and resource links. Helps maintainers
+quickly understand and prioritize incoming issues.","{""Documentación"": 0.0, ""Issues/PR"": 23.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 3.5}"
+microsoft/Microsoft-AI-Decision-Framework,link-checker,.github/workflows/link-checker.md,239670088,16,Issues/PR,media,True,empate entre Issues/PR y Mantenimiento/Otros,description+safe_outputs,"[""create-pull-request"", ""create-issue""]",Weekly broken-link sweep across docs/ and README.md with a PR (fallback issue) of safe fixes.,"{""Documentación"": 6.5, ""Issues/PR"": 7.5, ""Código"": 4.0, ""Mantenimiento/Otros"": 7.5}"
+microsoft/Web-Dev-For-Beginners,daily-repo-status,.github/workflows/daily-repo-status.md,231298906,90,Mantenimiento/Otros,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue""]","This workflow creates daily repo status reports. It gathers recent repository
+activity (issues, PRs, discussions, releases, code changes) and generates
+engaging GitHub issues with productivity insights, community highlights,
+and project recommendations.","{""Documentación"": 0.0, ""Issues/PR"": 7.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 9.5}"
+microsoft/agentrc,CI Failure Doctor,.github/workflows/ci-doctor.md,239701065,63,Código,media,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue"", ""add-comment"", ""update-issue"", ""noop"", ""messages""]",Investigates failed CI workflows to identify root causes and,"{""Documentación"": 0.0, ""Issues/PR"": 7.5, ""Código"": 9.0, ""Mantenimiento/Otros"": 1.0}"
+microsoft/apm,CLI Consistency Checker,.github/workflows/cli-consistency-checker.md,239424988,65,Documentación,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue""]","Inspects the APM CLI to identify inconsistencies, typos, bugs, or documentation gaps by running commands and analyzing output","{""Documentación"": 5.0, ""Issues/PR"": 3.0, ""Código"": 2.5, ""Mantenimiento/Otros"": 3.0}"
+microsoft/gctoolkit,relevance-check,.github/workflows/relevance-check.md,238844153,98,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment""]",Slash command to evaluate whether an issue or pull request is still relevant to the project,"{""Documentación"": 0.0, ""Issues/PR"": 13.5, ""Código"": 3.0, ""Mantenimiento/Otros"": 0.5}"
+microsoft/mcp,Documentation Updater,.github/workflows/doc-gap-detector.md,272279231,100,Documentación,alta,False,clasificación por palabras clave,description+safe_outputs,"[""report-failure-as-issue"", ""create-issue"", ""noop""]","Documentation gap detector for the Azure MCP repository
+Triggered on every push to main, analyzes diff to identify documentation gaps
+and files GitHub issues for copilot coding agent to implement.","{""Documentación"": 9.0, ""Issues/PR"": 6.5, ""Código"": 3.0, ""Mantenimiento/Otros"": 2.0}"
+microsoft/physical-ai-toolchain,AW Dependabot PR Review,.github/workflows/aw-dependabot-pr-review.md,262393811,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request-review-comment"", ""submit-pull-request-review"", ""add-comment"", ""noop""]",Advisory agentic review of Dependabot dependency update PRs for physical-ai-toolchain,"{""Documentación"": 1.5, ""Issues/PR"": 11.0, ""Código"": 4.0, ""Mantenimiento/Otros"": 6.5}"
+microsoft/pxt,documentation,.github/workflows/documentation.md,214807493,100,Documentación,media,False,clasificación por palabras clave,body+safe_outputs,"[""add-comment""]",,"{""Documentación"": 4.0, ""Issues/PR"": 3.5, ""Código"": 0.5, ""Mantenimiento/Otros"": 1.0}"
+microsoft/pxt-arcade,AI Documentation Check,.github/workflows/documentation.md,214801539,7,Issues/PR,media,False,clasificación por palabras clave,body+safe_outputs,"[""add-comment""]",,"{""Documentación"": 5.0, ""Issues/PR"": 5.5, ""Código"": 1.5, ""Mantenimiento/Otros"": 1.0}"
+microsoft/security-devops-action,ci-doctor,.github/workflows/ci-doctor.md,246937213,1,Issues/PR,media,False,clasificación por palabras clave,body+safe_outputs,"[""noop"", ""report-failure-as-issue"", ""create-issue"", ""add-labels"", ""add-comment"", ""create-pull-request""]",,"{""Documentación"": 0.0, ""Issues/PR"": 10.0, ""Código"": 8.5, ""Mantenimiento/Otros"": 2.5}"
+microsoft/typespec,bump-tcgc-csharp,.github/workflows/bump-tcgc-csharp.md,267361611,93,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""noop"", ""create-issue"", ""assign-to-agent""]","Daily TCGC version watcher for the http-client-csharp emitter. Checks the npm
+registry for new non-dev releases of @azure-tools/typespec-client-generator-core
+and, when a newer stable version is available and no equivalent issue already
+exists, files a tracking issue assigned to GitHub Copilot to perform the upgrade.","{""Documentación"": 0.0, ""Issues/PR"": 6.0, ""Código"": 3.5, ""Mantenimiento/Otros"": 3.5}"
+microsoft/vscode-black-formatter,issue-triage,.github/workflows/issue-triage.md,238657225,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""noop""]","When a new issue is opened — or when a maintainer comments `/triage-issue`
+on an existing issue — analyze its root cause, check whether the same issue
+could affect other extensions built from the
+microsoft/vscode-python-tools-extension-template or originate from the
+microsoft/vscode-common-python-lsp shared package, and look for related open
+issues on the upstream Black repository (psf/black). If applicable, suggest
+an upstream fix and surface relevant Black issues to the reporter.","{""Documentación"": 0.0, ""Issues/PR"": 19.0, ""Código"": 6.5, ""Mantenimiento/Otros"": 2.0}"
+microsoft/vscode-isort,issue-triage,.github/workflows/issue-triage.md,238657178,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""noop""]","When a new issue is opened — or when a maintainer comments `/triage-issue`
+on an existing issue — analyze its root cause, check whether the same issue
+could affect other extensions built from the
+microsoft/vscode-python-tools-extension-template or originate from the
+microsoft/vscode-common-python-lsp shared package, and look for related open
+issues on the upstream isort repository (PyCQA/isort). If applicable, suggest
+an upstream fix and surface relevant isort issues to the reporter.","{""Documentación"": 0.0, ""Issues/PR"": 19.0, ""Código"": 5.0, ""Mantenimiento/Otros"": 2.0}"
+microsoft/vscode-mypy,issue-triage,.github/workflows/issue-triage.md,238657506,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""noop""]","When a new issue is opened — or when a maintainer comments `/triage-issue`
+on an existing issue — analyze its root cause, check whether the same issue
+could affect other extensions built from the
+microsoft/vscode-python-tools-extension-template or originate from the
+microsoft/vscode-common-python-lsp shared package, and look for related open
+issues on the upstream mypy repository (python/mypy). If applicable, suggest
+an upstream fix and surface relevant mypy issues to the reporter.","{""Documentación"": 0.0, ""Issues/PR"": 19.0, ""Código"": 5.5, ""Mantenimiento/Otros"": 2.0}"
+microsoft/vscode-pylint,issue-triage,.github/workflows/issue-triage.md,238317795,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""noop""]","When a new issue is opened — or when a maintainer comments `/triage-issue`
+on an existing issue — analyze its root cause, check whether the same issue
+could affect other extensions built from the
+microsoft/vscode-python-tools-extension-template or originate from the
+microsoft/vscode-common-python-lsp shared package, and look for related open
+issues on the upstream Pylint repository (pylint-dev/pylint). If applicable, suggest
+an upstream fix and surface relevant Pylint issues to the reporter.","{""Documentación"": 0.0, ""Issues/PR"": 19.0, ""Código"": 5.0, ""Mantenimiento/Otros"": 2.0}"
+mono/SkiaSharp,auto-skia-sync,.github/workflows/auto-skia-sync.md,273469636,100,Mantenimiento/Otros,media,False,clasificación por palabras clave,description+safe_outputs,"[""staged""]","Daily upstream Skia milestone sync - merges new commits, resolves conflicts, builds, tests, and creates PRs.","{""Documentación"": 0.0, ""Issues/PR"": 0.0, ""Código"": 4.0, ""Mantenimiento/Otros"": 5.0}"
+ohcnetwork/care_fe,daily-playwright-improver,.github/workflows/daily-playwright-improver.md,231674544,65,Código,media,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue"", ""add-comment"", ""create-pull-request"", ""missing-tool""]","Daily agent that incrementally improves Playwright E2E test coverage for
+ohcnetwork/care_fe. Identifies under-tested pages and components, writes
+new tests or strengthens existing ones, and opens a draft PR each weekday.","{""Documentación"": 0.0, ""Issues/PR"": 9.5, ""Código"": 10.5, ""Mantenimiento/Otros"": 0.5}"
+openvinotoolkit/openvino,ci-doctor-mq,.github/workflows/ci-doctor-mq.md,279622949,100,Mantenimiento/Otros,media,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""jobs""]","This workflow is an automated CI failure investigator for the GitHub Actions Merge Queue.
+It triggers when monitored merge-queue workflows fail, performs deep analysis of the failure,
+and sends a second escalation alert to Microsoft Teams when the same failure pattern
+has 3 or more occurrences within the last 12 hours.","{""Documentación"": 0.0, ""Issues/PR"": 2.0, ""Código"": 0.0, ""Mantenimiento/Otros"": 3.0}"
+openvinotoolkit/openvino.genai,ci-doctor,.github/workflows/ci-doctor.md,238641472,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue"", ""add-comment"", ""update-issue"", ""messages""]","This workflow is an automated CI failure investigator that triggers when monitored workflows fail.
+Performs deep analysis of GitHub Actions workflow failures to identify root causes,
+patterns, and provide actionable remediation steps. Analyzes logs, error messages,
+and workflow configuration to help diagnose and resolve CI issues efficiently.","{""Documentación"": 0.0, ""Issues/PR"": 8.0, ""Código"": 0.0, ""Mantenimiento/Otros"": 2.0}"
+opsmill/infrahub,bug-agent-analyst,.github/workflows/bug-agent-analyst.md,265686013,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""github-app"", ""report-failure-as-issue"", ""add-comment"", ""add-labels"", ""missing-tool""]",Root cause analysis for bug issues triggered by /bug-analyze command,"{""Documentación"": 0.0, ""Issues/PR"": 9.5, ""Código"": 7.5, ""Mantenimiento/Otros"": 1.0}"
+popey/slomore,repo-assist,.github/workflows/repo-assist.md,287859912,76,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs regularly (twice a day by default) to assist maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 20.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+prowler-cloud/prowler,issue-triage,.github/workflows/issue-triage.md,237648702,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""threat-detection""]",[Experimental] AI-powered issue triage for Prowler - produces coding-agent-ready fix plans,"{""Documentación"": 0.0, ""Issues/PR"": 14.0, ""Código"": 2.0, ""Mantenimiento/Otros"": 1.0}"
+ptarmiganlabs/butler-sos,Duplicate Code Detector,.github/workflows/duplicate-code-detector.md,240361084,2,Código,media,False,clasificación por palabras clave,description+safe_outputs,"[""footer"", ""create-issue""]",Identifies duplicate code patterns across the codebase and suggests refactoring opportunities,"{""Documentación"": 0.0, ""Issues/PR"": 8.0, ""Código"": 9.0, ""Mantenimiento/Otros"": 2.0}"
+pulumi/pulumi-azure-native,azure-native-pr-rereview,.github/workflows/azure-native-pr-rereview.md,245665452,100,Issues/PR,alta,False,clasificación por palabras clave,description,[],Run PR re-review on explicit maintainer slash command.,"{""Documentación"": 0.0, ""Issues/PR"": 5.0, ""Código"": 0.0, ""Mantenimiento/Otros"": 0.0}"
+pulumi/pulumi-kubernetes-operator,kubernetes-operator-pr-rereview,.github/workflows/kubernetes-operator-pr-rereview.md,245343891,100,Issues/PR,alta,False,clasificación por palabras clave,description,[],Run PR re-review on explicit maintainer slash command.,"{""Documentación"": 0.0, ""Issues/PR"": 6.0, ""Código"": 0.0, ""Mantenimiento/Otros"": 0.5}"
+py-why/dowhy,repo-assist,.github/workflows/repo-assist.md,246249284,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs 2 times a day to support contributors and maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 21.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+pydantic/pydantic-ai,Pydantic AI Bug Hunter,.github/workflows/pydantic-ai-bug-hunter.md,281818743,14,Issues/PR,media,False,clasificación por palabras clave,description+safe_outputs,"[""footer"", ""activation-comments"", ""noop"", ""create-issue""]","Find a reproducible, user-impacting bug in pydantic-ai and file a report issue. Runs on the Pydantic AI gh-aw shim; the task prompt is iterable from a Logfire managed variable.","{""Documentación"": 0.0, ""Issues/PR"": 4.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 2.0}"
+rancher/dashboard,daily-accessibility-review,.github/workflows/daily-accessibility-review.md,257811319,90,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""mentions"", ""allowed-github-references"", ""create-discussion"", ""add-comment""]","This workflow is an automated accessibility compliance checker for web applications.
+Reviews websites against WCAG 2.2 guidelines using Playwright browser automation.
+Identifies accessibility issues and creates GitHub discussions or issues with detailed
+findings and remediation recommendations. Helps maintain accessibility standards
+continuously throughout the development cycle.","{""Documentación"": 0.0, ""Issues/PR"": 7.0, ""Código"": 1.0, ""Mantenimiento/Otros"": 4.5}"
+sergey-tihon/Clippit,clippy,.github/workflows/clippy.md,244798591,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""messages"", ""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs 2 times a day to support contributors and maintainers.
+Can also be triggered on-demand via '/clippy <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 21.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 2.0}"
+shanselman/WindowsEdgeLight,repo-assist,.github/workflows/repo-assist.md,260464468,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs 2 times a day to support contributors and maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 21.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+shanselman/winget-tui,repo-assist,.github/workflows/repo-assist.md,247238079,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""create-pull-request"", ""push-to-pull-request-branch"", ""create-issue"", ""update-issue"", ""add-labels"", ""remove-labels""]","A friendly repository assistant that runs 2 times a day to support contributors and maintainers.
+Can also be triggered on-demand via '/repo-assist <instructions>' to perform specific tasks.
+- Labels and triages open issues
+- Comments helpfully on open issues to unblock contributors and onboard newcomers
+- Identifies issues that can be fixed and creates draft pull requests with fixes
+- Improves performance, testing, and code quality via PRs
+- Makes engineering investments: dependency updates, CI improvements, tooling
+- Updates its own PRs when CI fails or merge conflicts arise
+- Nudges stale PRs waiting for author response
+- Takes the repository forward with proactive improvements
+- Maintains a persistent memory of work done and what remains
+Always polite, constructive, and mindful of the project's goals.","{""Documentación"": 0.0, ""Issues/PR"": 21.5, ""Código"": 11.0, ""Mantenimiento/Otros"": 4.0}"
+svenjacobs/lokksmith,update-dependency-matrix,.github/workflows/update-dependency-matrix.md,248833793,9,Código,alta,False,clasificación por palabras clave,body+safe_outputs,"[""create-pull-request""]",,"{""Documentación"": 1.0, ""Issues/PR"": 0.5, ""Código"": 5.5, ""Mantenimiento/Otros"": 3.5}"
+sytone/obsidian-queryallthethings,Code Simplifier,.github/workflows/code-simplifier.md,239260427,58,Código,alta,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request""]","Analyzes recently modified code and creates pull requests with simplifications that improve clarity, consistency, and maintainability while preserving functionality","{""Documentación"": 0.0, ""Issues/PR"": 3.0, ""Código"": 8.5, ""Mantenimiento/Otros"": 1.0}"
+talk2MeGooseman/stream_closed_captioner_phoenix,daily-test-improver,.github/workflows/daily-test-improver.md,224782369,100,Código,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-comment"", ""create-issue"", ""create-pull-request"", ""github-token"", ""push-to-pull-request-branch"", ""update-issue""]","A testing-focused repository assistant that runs daily to improve test quality and coverage.
+Can also be triggered on-demand via '/test-assist <instructions>' to perform specific tasks.
+- Discovers and validates build, test, and coverage commands for the repository
+- Identifies testing gaps and high-value test opportunities
+- Implements new tests with measured coverage impact
+- Maintains testing-related PRs when CI fails or conflicts arise
+- Records testing techniques and learnings in persistent memory
+- Updates a monthly activity summary for maintainer visibility
+Always thoughtful, quality-focused, and mindful of test maintainability.","{""Documentación"": 0.0, ""Issues/PR"": 8.0, ""Código"": 12.0, ""Mantenimiento/Otros"": 3.5}"
+taosdata/TDengine,issue-triage,.github/workflows/issue-triage.md,238007534,100,Issues/PR,alta,False,clasificación por palabras clave,description+safe_outputs,"[""add-labels"", ""add-comment""]","Intelligent issue triage assistant that processes new and reopened issues.
+Analyzes issue content, selects appropriate labels, detects spam, gathers context
+from similar issues, and provides analysis notes including debugging strategies,
+reproduction steps, and resource links. Helps maintainers quickly understand and
+prioritize incoming issues.","{""Documentación"": 0.0, ""Issues/PR"": 24.0, ""Código"": 2.5, ""Mantenimiento/Otros"": 5.0}"
+timrogers/iata-code-decoder-api,daily-repo-status,.github/workflows/daily-repo-status.md,279791700,90,Mantenimiento/Otros,alta,False,clasificación por palabras clave,description+safe_outputs,"[""mentions"", ""allowed-github-references"", ""create-issue""]","This workflow creates daily repo status reports. It gathers recent repository
+activity (issues, PRs, discussions, releases, code changes) and generates
+engaging GitHub issues with productivity insights, community highlights,
+and project recommendations.","{""Documentación"": 0.0, ""Issues/PR"": 7.0, ""Código"": 3.0, ""Mantenimiento/Otros"": 9.5}"
+tosin2013/mcp-adr-analysis-server,AI Executor Integration,.github/workflows/ai-executor-integration.md,234942591,17,Código,media,False,clasificación por palabras clave,description+safe_outputs,"[""create-issue"", ""add-comment""]","Tests AI executor in prompt and full modes, validates AI configuration and prompt generation for all tools","{""Documentación"": 0.0, ""Issues/PR"": 4.0, ""Código"": 5.5, ""Mantenimiento/Otros"": 0.5}"
+vaadin/flow,Documentation Bot,.github/workflows/doc-bot.md,236577655,100,Documentación,media,False,clasificación por palabras clave,description+safe_outputs,"[""create-pull-request"", ""assign-to-user"", ""add-comment""]","Analyzes PR changes and creates documentation updates in vaadin/docs
+when code changes affect user-facing features, APIs, or behavior.","{""Documentación"": 9.0, ""Issues/PR"": 8.5, ""Código"": 8.5, ""Mantenimiento/Otros"": 1.5}"
+wp-media/wp-rocket,PR Release Documentation Generator,.github/workflows/pr-release-doc-generator.md,236702104,9,Código,media,False,clasificación por palabras clave,body,[],,"{""Documentación"": 4.5, ""Issues/PR"": 4.5, ""Código"": 5.5, ""Mantenimiento/Otros"": 3.0}"

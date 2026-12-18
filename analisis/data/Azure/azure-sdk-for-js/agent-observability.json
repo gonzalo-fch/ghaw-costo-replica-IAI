@@ -1,0 +1,213 @@
+{
+  "repo_owner": "Azure",
+  "repo_name": "azure-sdk-for-js",
+  "repo_full_name": "Azure/azure-sdk-for-js",
+  "workflow_id": 296487007,
+  "workflow_name": "Agent observability report",
+  "workflow_file": ".github/workflows/agent-observability.lock.yml",
+  "workflow_path": ".github/workflows/agent-observability.md",
+  "repo_metadata": {
+    "repo_owner": "Azure",
+    "repo_name": "azure-sdk-for-js",
+    "url": "https://github.com/Azure/azure-sdk-for-js",
+    "license": "MIT",
+    "main_language": "TypeScript",
+    "forks": 1377,
+    "stars": 2295,
+    "created_at": "2017-10-25T18:44:09Z",
+    "updated_at": "2026-06-27T09:21:43Z",
+    "pushed_at": "2026-06-27T09:21:37Z"
+  },
+  "workflow_metadata": {
+    "path": ".github/workflows/agent-observability.md",
+    "lock_path": ".github/workflows/agent-observability.lock.yml",
+    "name": null,
+    "description": "Weekly agent observability report for this repository. Posts a\nstructured comment on a long-lived tracking issue (its number is set\nin the add-comment safe-output below). Measures Tier 1 (leading\nindicators) from the AI-Forward Starter Kit plus Copilot Code Review\nreaction quality. Follows the gh-aw DataOps pattern: all data is\ngathered by an authenticated shell step (zero AI tokens,\ndeterministic), and the agent only reads the pre-computed JSON and\nwrites the narrative.",
+    "engine": null,
+    "source": null,
+    "timeout_minutes": null,
+    "on": [
+      "workflow_dispatch",
+      "# Phased rollout",
+      "# cadence, uncomment",
+      "#   schedule",
+      "#     - cron"
+    ],
+    "safe_outputs": [
+      "# Report hygiene (gh-aw report best practices)",
+      "mentions",
+      "allowed-github-references",
+      "add-comment"
+    ],
+    "frontmatter": "on:\n  workflow_dispatch:\n    inputs:\n      window_days:\n        description: How many days back to measure (default 7)\n        required: false\n        default: \"7\"\n        type: string\n  # Phased rollout: this is intended to run weekly (Monday). The\n  # schedule is intentionally left off for the initial rollout so we\n  # run it a few times on demand (workflow_dispatch) and confirm the\n  # output is stable before enabling automation. To turn on the weekly\n  # cadence, uncomment:\n  #   schedule:\n  #     - cron: \"weekly on monday\"\ndescription: |\n  Weekly agent observability report for this repository. Posts a\n  structured comment on a long-lived tracking issue (its number is set\n  in the add-comment safe-output below). Measures Tier 1 (leading\n  indicators) from the AI-Forward Starter Kit plus Copilot Code Review\n  reaction quality. Follows the gh-aw DataOps pattern: all data is\n  gathered by an authenticated shell step (zero AI tokens,\n  deterministic), and the agent only reads the pre-computed JSON and\n  writes the narrative.\npermissions:\n  contents: read\n  actions: read\n  pull-requests: read\n  issues: read\n  copilot-requests: write\n# DataOps: collect every metric in a deterministic, authenticated shell\n# step (GH_TOKEN → 5000 req/hr, runs outside the agent sandbox). The\n# agent never makes API calls; it only reads /tmp/gh-aw/agent/*.json.\n#\n# The collection logic lives in a committed sibling script,\n# agent-observability-collect.sh, rather than inline here — so it gets\n# shellcheck, editor highlighting, LSP, and clean diffs. In production\n# the agent job sparse-checks-out `.github` before this step, so the\n# script is on disk and `bash .github/workflows/...sh` resolves.\n#\n# KNOWN LIMITATION (for future us): `gh aw trial` CANNOT exercise this\n# script. In trial mode the agent job checks out the --logical-repo\n# (the simulated target), not this branch, so the unmerged script is\n# absent and the step fails with \"No such file\". This is a trial\n# limitation, not a production bug. To validate pre-merge: run the\n# script standalone (it is shellcheck-clean and takes REPO/WINDOW_DAYS/\n# OUTDIR env), and rely on the fact that the identical logic passed a\n# full `gh aw trial` while it was still inline. Once merged to the\n# default branch, the normal workflow_dispatch run exercises it for real.\nsteps:\n  - name: Collect observability data\n    env:\n      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}\n      # The repository the workflow runs in. In trial mode, gh aw's\n      # --logical-repo sets this to the simulated target, so the same\n      # value works for both production and trials.\n      REPO: ${{ github.repository }}\n      WINDOW_DAYS: ${{ github.event.inputs.window_days || '7' }}\n      OUTDIR: /tmp/gh-aw/agent\n    run: bash .github/workflows/agent-observability-collect.sh\ntools:\n  bash: true\nsafe-outputs:\n  # Report hygiene (gh-aw report best practices): no @mentions (the\n  # tracking issue is assigned to the owner, who is already subscribed),\n  # and no bare #NNN references (they would backlink onto every cited PR\n  # each week). Use full markdown links for PRs instead.\n  mentions: false\n  allowed-github-references: []\n  add-comment:\n    max: 1\n    # The long-lived tracking issue this report comments on each week.\n    # NOTE: gh-aw requires a literal issue number here (a ${{ vars.* }}\n    # expression silently disables fixed-target mode and breaks posting),\n    # so this is a per-deployment constant rather than a repo variable.\n    # To deploy in another repo, create a tracking issue and put its\n    # number here.\n    target: \"38930\"\n    hide-older-comments: true\n    footer: false\n",
+    "task_description": "Weekly agent observability report for this repository. Posts a\nstructured comment on a long-lived tracking issue (its number is set\nin the add-comment safe-output below). Measures Tier 1 (leading\nindicators) from the AI-Forward Starter Kit plus Copilot Code Review\nreaction quality. Follows the gh-aw DataOps pattern: all data is\ngathered by an authenticated shell step (zero AI tokens,\ndeterministic), and the agent only reads the pre-computed JSON and\nwrites the narrative.",
+    "ghawh": {
+      "source_markdown_file_snapshot_id": 335,
+      "source_markdown_file_version_id": 335,
+      "lock_file_snapshot_id": 335
+    }
+  },
+  "extraction_source": "billing/dataset",
+  "extraction_commit": "08e1a1b1",
+  "runs": [
+    {
+      "run_id": 31517375758,
+      "run_attempt": 1,
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-08-11T17:24:17Z",
+      "html_url": "https://github.com/Azure/azure-sdk-for-js/actions/runs/31517375758",
+      "agent_ran": true,
+      "agent_conclusion": "success",
+      "model": "claude-sonnet-5",
+      "engine": null,
+      "engine_model": null,
+      "task_description": "Weekly agent observability report for this repository. Posts a\nstructured comment on a long-lived tracking issue (its number is set\nin the add-comment safe-output below). Measures Tier 1 (leading\nindicators) from the AI-Forward Starter Kit plus Copilot Code Review\nreaction quality. Follows the gh-aw DataOps pattern: all data is\ngathered by an authenticated shell step (zero AI tokens,\ndeterministic), and the agent only reads the pre-computed JSON and\nwrites the narrative.",
+      "task_category": "Issues/PR",
+      "task_category_doubtful": false,
+      "run_started_at": "2026-08-11T17:24:17Z",
+      "updated_at": "2026-08-11T17:32:45Z",
+      "head_branch": "main",
+      "head_sha": "f59f233c041140d9805c296d89b1ab60ac75155a",
+      "run_duration_ms_github": 508000.0,
+      "aic_is_null": false,
+      "billing": {
+        "agent": {
+          "aic": 20.78827,
+          "aic_usd": 0.2078827,
+          "input_tokens": 5454,
+          "output_tokens": 2687,
+          "cache_read_tokens": 145386,
+          "cache_write_tokens": 56411,
+          "reasoning_tokens": 0,
+          "ai_request_count": 4,
+          "models": "claude-sonnet-5",
+          "aic_from_records": 20.78827,
+          "provenance": "gh aw run_summary.json .token_usage_summary (modelos: claude-sonnet-5)"
+        },
+        "github_actions": {
+          "vm_seconds": 466.0,
+          "ceil_minutes": 10.0,
+          "cost_usd_notional": 0.04400000000000001,
+          "cost_usd_actual": 0.0,
+          "runner_skus": [
+            "actions_linux",
+            "actions_linux_slim"
+          ],
+          "billable_by_os": {
+            "UBUNTU": {
+              "total_ms": 0,
+              "jobs": 5
+            }
+          }
+        }
+      },
+      "estimated_total_cost_usd": 0.2518827,
+      "agent_job": {
+        "job_id": 93865905648,
+        "job_name": "agent",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-08-11T17:24:45Z",
+        "completed_at": "2026-08-11T17:28:44Z",
+        "duration_seconds": 239.0,
+        "duration_minutes": 4.0,
+        "runner_name": "GitHub Actions 1051886607",
+        "runner_labels_raw": "[\"ubuntu-latest\"]",
+        "runner_sku": "actions_linux",
+        "rate_usd_per_min": 0.006,
+        "ceil_minutes": 4.0,
+        "actions_cost_usd_notional": 0.024,
+        "model": "claude-sonnet-5"
+      },
+      "jobs": [
+        {
+          "job_id": 93865801784,
+          "job_name": "activation",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-08-11T17:24:22Z",
+          "completed_at": "2026-08-11T17:24:40Z",
+          "duration_seconds": 18.0,
+          "duration_minutes": 1.0,
+          "runner_name": "GitHub Actions 1051886530",
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 1.0,
+          "actions_cost_usd_notional": 0.002,
+          "model": "claude-sonnet-5"
+        },
+        {
+          "job_id": 93865905648,
+          "job_name": "agent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-08-11T17:24:45Z",
+          "completed_at": "2026-08-11T17:28:44Z",
+          "duration_seconds": 239.0,
+          "duration_minutes": 4.0,
+          "runner_name": "GitHub Actions 1051886607",
+          "runner_labels_raw": "[\"ubuntu-latest\"]",
+          "runner_sku": "actions_linux",
+          "rate_usd_per_min": 0.006,
+          "ceil_minutes": 4.0,
+          "actions_cost_usd_notional": 0.024,
+          "model": "claude-sonnet-5"
+        },
+        {
+          "job_id": 93867055310,
+          "job_name": "detection",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-08-11T17:28:50Z",
+          "completed_at": "2026-08-11T17:30:11Z",
+          "duration_seconds": 81.0,
+          "duration_minutes": 2.0,
+          "runner_name": "GitHub Actions 1051888048",
+          "runner_labels_raw": "[\"ubuntu-latest\"]",
+          "runner_sku": "actions_linux",
+          "rate_usd_per_min": 0.006,
+          "ceil_minutes": 2.0,
+          "actions_cost_usd_notional": 0.012,
+          "model": "claude-sonnet-5"
+        },
+        {
+          "job_id": 93867456020,
+          "job_name": "safe_outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-08-11T17:30:25Z",
+          "completed_at": "2026-08-11T17:31:37Z",
+          "duration_seconds": 72.0,
+          "duration_minutes": 2.0,
+          "runner_name": "GitHub Actions 1051888667",
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 2.0,
+          "actions_cost_usd_notional": 0.004,
+          "model": "claude-sonnet-5"
+        },
+        {
+          "job_id": 93867880999,
+          "job_name": "conclusion",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-08-11T17:31:48Z",
+          "completed_at": "2026-08-11T17:32:44Z",
+          "duration_seconds": 56.0,
+          "duration_minutes": 1.0,
+          "runner_name": "GitHub Actions 1051889033",
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 1.0,
+          "actions_cost_usd_notional": 0.002,
+          "model": "claude-sonnet-5"
+        }
+      ]
+    }
+  ]
+}

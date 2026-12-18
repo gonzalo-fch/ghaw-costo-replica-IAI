@@ -1,0 +1,225 @@
+{
+  "repo_owner": "evcc-io",
+  "repo_name": "evcc",
+  "repo_full_name": "evcc-io/evcc",
+  "workflow_id": 226435015,
+  "workflow_name": "Triage Agent",
+  "workflow_file": ".github/workflows/triage-agent.lock.yml",
+  "workflow_path": ".github/workflows/triage-agent.md",
+  "repo_metadata": {
+    "repo_owner": "evcc-io",
+    "repo_name": "evcc",
+    "url": "https://github.com/evcc-io/evcc",
+    "license": "MIT",
+    "main_language": "Go",
+    "forks": 1384,
+    "stars": 6876,
+    "created_at": "2019-12-06T16:27:04Z",
+    "updated_at": "2026-06-27T20:28:59Z",
+    "pushed_at": "2026-06-27T20:29:05Z"
+  },
+  "workflow_metadata": {
+    "path": ".github/workflows/triage-agent.md",
+    "lock_path": ".github/workflows/triage-agent.lock.yml",
+    "name": null,
+    "description": null,
+    "engine": null,
+    "source": "githubnext/gh-aw/.github/workflows/issue-triage-agent.md@87fe98fa15e2bb50f41225a356bbc07318b54fcf",
+    "timeout_minutes": "5",
+    "on": [
+      "issues",
+      "pull_request"
+    ],
+    "safe_outputs": [
+      "add-labels",
+      "add-comment"
+    ],
+    "frontmatter": "timeout-minutes: 5\nstrict: true\non:\n  issues:\n    types: [opened, edited, reopened]\n  pull_request:\n    types: [opened, edited, reopened]\nif: \"false\"\npermissions:\n  contents: read\n  issues: read\n  pull-requests: read\ntools:\n  github:\n    toolsets: [issues, pull_requests, labels]\nsafe-outputs:\n  add-labels:\n    allowed: [bug, enhancement, documentation, question, device, tariff, vehicle, heating]\n  add-comment: {}\nsource: githubnext/gh-aw/.github/workflows/issue-triage-agent.md@87fe98fa15e2bb50f41225a356bbc07318b54fcf\n",
+    "task_description": null,
+    "ghawh": {
+      "source_markdown_file_snapshot_id": 687,
+      "source_markdown_file_version_id": 687,
+      "lock_file_snapshot_id": 687
+    }
+  },
+  "extraction_source": "billing/dataset",
+  "extraction_commit": "08e1a1b1",
+  "runs": [
+    {
+      "run_id": 36108401776,
+      "run_attempt": 1,
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-09-25T07:35:19Z",
+      "html_url": "https://github.com/evcc-io/evcc/actions/runs/36108401776",
+      "agent_ran": false,
+      "agent_conclusion": "skipped",
+      "model": null,
+      "engine": null,
+      "engine_model": null,
+      "task_description": null,
+      "task_category": "Issues/PR",
+      "task_category_doubtful": false,
+      "run_started_at": "2026-09-25T07:35:19Z",
+      "updated_at": "2026-09-25T07:35:21Z",
+      "head_branch": "fix/growatt-tlxh-battery-mode",
+      "head_sha": "01449b6ab1f07187ca7417d0b5e0c0e0da02d2b2",
+      "run_duration_ms_github": 2000.0,
+      "aic_is_null": true,
+      "billing": {
+        "agent": {
+          "aic": null,
+          "aic_usd": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "cache_read_tokens": null,
+          "cache_write_tokens": null,
+          "reasoning_tokens": null,
+          "ai_request_count": null,
+          "models": null,
+          "aic_from_records": null,
+          "provenance": null
+        },
+        "github_actions": {
+          "vm_seconds": 0.0,
+          "ceil_minutes": 0.0,
+          "cost_usd_notional": 0.0,
+          "cost_usd_actual": 0.0,
+          "runner_skus": [
+            "actions_linux",
+            "actions_linux_slim"
+          ],
+          "billable_by_os": {
+            "UBUNTU": {
+              "total_ms": 0,
+              "jobs": 6
+            }
+          }
+        }
+      },
+      "estimated_total_cost_usd": null,
+      "agent_job": {
+        "job_id": 107986092979,
+        "job_name": "agent",
+        "status": "completed",
+        "conclusion": "skipped",
+        "started_at": "2026-09-25T07:35:20Z",
+        "completed_at": "2026-09-25T07:35:20Z",
+        "duration_seconds": 0.0,
+        "duration_minutes": 0.0,
+        "runner_name": null,
+        "runner_labels_raw": "[\"ubuntu-latest\"]",
+        "runner_sku": "actions_linux",
+        "rate_usd_per_min": 0.006,
+        "ceil_minutes": 0.0,
+        "actions_cost_usd_notional": 0.0,
+        "model": null
+      },
+      "jobs": [
+        {
+          "job_id": 107986092481,
+          "job_name": "activation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-09-25T07:35:20Z",
+          "completed_at": "2026-09-25T07:35:20Z",
+          "duration_seconds": 0.0,
+          "duration_minutes": 0.0,
+          "runner_name": null,
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 0.0,
+          "actions_cost_usd_notional": 0.0,
+          "model": null
+        },
+        {
+          "job_id": 107986092979,
+          "job_name": "agent",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-09-25T07:35:20Z",
+          "completed_at": "2026-09-25T07:35:20Z",
+          "duration_seconds": 0.0,
+          "duration_minutes": 0.0,
+          "runner_name": null,
+          "runner_labels_raw": "[\"ubuntu-latest\"]",
+          "runner_sku": "actions_linux",
+          "rate_usd_per_min": 0.006,
+          "ceil_minutes": 0.0,
+          "actions_cost_usd_notional": 0.0,
+          "model": null
+        },
+        {
+          "job_id": 107986093292,
+          "job_name": "detection",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-09-25T07:35:20Z",
+          "completed_at": "2026-09-25T07:35:20Z",
+          "duration_seconds": 0.0,
+          "duration_minutes": 0.0,
+          "runner_name": null,
+          "runner_labels_raw": "[\"ubuntu-latest\"]",
+          "runner_sku": "actions_linux",
+          "rate_usd_per_min": 0.006,
+          "ceil_minutes": 0.0,
+          "actions_cost_usd_notional": 0.0,
+          "model": null
+        },
+        {
+          "job_id": 107986093852,
+          "job_name": "conclusion",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-09-25T07:35:20Z",
+          "completed_at": "2026-09-25T07:35:20Z",
+          "duration_seconds": 0.0,
+          "duration_minutes": 0.0,
+          "runner_name": null,
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 0.0,
+          "actions_cost_usd_notional": 0.0,
+          "model": null
+        },
+        {
+          "job_id": 107986093999,
+          "job_name": "safe_outputs",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-09-25T07:35:20Z",
+          "completed_at": "2026-09-25T07:35:20Z",
+          "duration_seconds": 0.0,
+          "duration_minutes": 0.0,
+          "runner_name": null,
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 0.0,
+          "actions_cost_usd_notional": 0.0,
+          "model": null
+        },
+        {
+          "job_id": 107986122918,
+          "job_name": "pre_activation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-09-25T07:35:27Z",
+          "completed_at": "2026-09-25T07:35:20Z",
+          "duration_seconds": 0.0,
+          "duration_minutes": 0.0,
+          "runner_name": null,
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 0.0,
+          "actions_cost_usd_notional": 0.0,
+          "model": null
+        }
+      ]
+    }
+  ]
+}

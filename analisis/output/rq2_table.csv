@@ -1,0 +1,12 @@
+indicator,full_sample,sensitivity
+Ejecuciones,3625,3576
+Actions acumulado (USD),12261.830000000002,101.2
+Inferencia acumulada (USD),1137.82436856,1137.82436856
+Total acumulado (USD),13399.65436856,1239.02436856
+Actions acumulado (%),91.50855434577694,8.167716678374543
+Inferencia acumulada (%),8.491445654223071,91.83228332162545
+Ejecuciones con costo positivo,3380,3331
+"Actions individual, media (%)",54.41704076463972,53.74650188666534
+"Actions individual, mediana (%)",30.22225378712357,29.272719289258376
+"Inferencia individual, media (%)",45.58295923536028,46.25349811333466
+"Inferencia individual, mediana (%)",69.77774621287642,70.72728071074162

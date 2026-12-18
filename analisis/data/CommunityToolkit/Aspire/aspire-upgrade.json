@@ -1,0 +1,202 @@
+{
+  "repo_owner": "CommunityToolkit",
+  "repo_name": "Aspire",
+  "repo_full_name": "CommunityToolkit/Aspire",
+  "workflow_id": 245414729,
+  "workflow_name": "aspire-upgrade",
+  "workflow_file": ".github/workflows/aspire-upgrade.lock.yml",
+  "workflow_path": ".github/workflows/aspire-upgrade.md",
+  "repo_metadata": {
+    "repo_owner": "CommunityToolkit",
+    "repo_name": "Aspire",
+    "url": "https://github.com/CommunityToolkit/Aspire",
+    "license": "MIT",
+    "main_language": "C#",
+    "forks": 177,
+    "stars": 612,
+    "created_at": "2024-07-04T18:06:28Z",
+    "updated_at": "2026-06-26T15:55:42Z",
+    "pushed_at": "2026-06-27T20:22:40Z"
+  },
+  "workflow_metadata": {
+    "path": ".github/workflows/aspire-upgrade.md",
+    "lock_path": ".github/workflows/aspire-upgrade.lock.yml",
+    "name": null,
+    "description": null,
+    "engine": "copilot",
+    "source": null,
+    "timeout_minutes": null,
+    "on": [],
+    "safe_outputs": [],
+    "frontmatter": "on:\n    workflow_dispatch:\npermissions:\n    contents: read\n    issues: read\n    pull-requests: read\nengine: copilot\nnetwork:\n    allowed:\n        - defaults\n        - dotnet\ntools:\n    github:\n        toolsets: [default]\n    edit:\n    bash: true\nsafe-outputs:\n    create-pull-request:\n",
+    "task_description": null,
+    "ghawh": {
+      "source_markdown_file_snapshot_id": 1972,
+      "source_markdown_file_version_id": 1972,
+      "lock_file_snapshot_id": 1972
+    }
+  },
+  "extraction_source": "billing/dataset",
+  "extraction_commit": "08e1a1b1",
+  "runs": [
+    {
+      "run_id": 40613589883,
+      "run_attempt": 1,
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-28T01:12:09Z",
+      "html_url": "https://github.com/CommunityToolkit/Aspire/actions/runs/40613589883",
+      "agent_ran": true,
+      "agent_conclusion": "failure",
+      "model": null,
+      "engine": "copilot",
+      "engine_model": null,
+      "task_description": null,
+      "task_category": "Código",
+      "task_category_doubtful": false,
+      "run_started_at": "2026-10-28T01:12:09Z",
+      "updated_at": "2026-10-28T01:14:19Z",
+      "head_branch": "main",
+      "head_sha": "be31c0accfd70343ffc9bcc5f902a3afdf3f4832",
+      "run_duration_ms_github": 130000.0,
+      "aic_is_null": false,
+      "billing": {
+        "agent": {
+          "aic": 0.0,
+          "aic_usd": 0.0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "cache_read_tokens": null,
+          "cache_write_tokens": null,
+          "reasoning_tokens": null,
+          "ai_request_count": null,
+          "models": null,
+          "aic_from_records": null,
+          "provenance": "gh aw logs json .aic"
+        },
+        "github_actions": {
+          "vm_seconds": 108.0,
+          "ceil_minutes": 4.0,
+          "cost_usd_notional": 0.016,
+          "cost_usd_actual": 0.0,
+          "runner_skus": [
+            "actions_linux",
+            "actions_linux_slim"
+          ],
+          "billable_by_os": {
+            "UBUNTU": {
+              "total_ms": 0,
+              "jobs": 5
+            }
+          }
+        }
+      },
+      "estimated_total_cost_usd": 0.016,
+      "agent_job": {
+        "job_id": 122570904380,
+        "job_name": "agent",
+        "status": "completed",
+        "conclusion": "failure",
+        "started_at": "2026-10-28T01:12:39Z",
+        "completed_at": "2026-10-28T01:13:47Z",
+        "duration_seconds": 68.0,
+        "duration_minutes": 2.0,
+        "runner_name": "GitHub Actions 1007412726",
+        "runner_labels_raw": "[\"ubuntu-latest\"]",
+        "runner_sku": "actions_linux",
+        "rate_usd_per_min": 0.006,
+        "ceil_minutes": 2.0,
+        "actions_cost_usd_notional": 0.012,
+        "model": null
+      },
+      "jobs": [
+        {
+          "job_id": 122570760521,
+          "job_name": "activation",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-10-28T01:12:22Z",
+          "completed_at": "2026-10-28T01:12:37Z",
+          "duration_seconds": 15.0,
+          "duration_minutes": 1.0,
+          "runner_name": "GitHub Actions 1007412722",
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 1.0,
+          "actions_cost_usd_notional": 0.002,
+          "model": null
+        },
+        {
+          "job_id": 122570904380,
+          "job_name": "agent",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-10-28T01:12:39Z",
+          "completed_at": "2026-10-28T01:13:47Z",
+          "duration_seconds": 68.0,
+          "duration_minutes": 2.0,
+          "runner_name": "GitHub Actions 1007412726",
+          "runner_labels_raw": "[\"ubuntu-latest\"]",
+          "runner_sku": "actions_linux",
+          "rate_usd_per_min": 0.006,
+          "ceil_minutes": 2.0,
+          "actions_cost_usd_notional": 0.012,
+          "model": null
+        },
+        {
+          "job_id": 122571301538,
+          "job_name": "conclusion",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-10-28T01:13:53Z",
+          "completed_at": "2026-10-28T01:14:18Z",
+          "duration_seconds": 25.0,
+          "duration_minutes": 1.0,
+          "runner_name": "GitHub Actions 1007412888",
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 1.0,
+          "actions_cost_usd_notional": 0.002,
+          "model": null
+        },
+        {
+          "job_id": 122571302487,
+          "job_name": "detection",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-10-28T01:13:48Z",
+          "completed_at": "2026-10-28T01:13:47Z",
+          "duration_seconds": 0.0,
+          "duration_minutes": 0.0,
+          "runner_name": null,
+          "runner_labels_raw": "[\"ubuntu-latest\"]",
+          "runner_sku": "actions_linux",
+          "rate_usd_per_min": 0.006,
+          "ceil_minutes": 0.0,
+          "actions_cost_usd_notional": 0.0,
+          "model": null
+        },
+        {
+          "job_id": 122571303058,
+          "job_name": "safe_outputs",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-10-28T01:13:48Z",
+          "completed_at": "2026-10-28T01:13:47Z",
+          "duration_seconds": 0.0,
+          "duration_minutes": 0.0,
+          "runner_name": null,
+          "runner_labels_raw": "[\"ubuntu-slim\"]",
+          "runner_sku": "actions_linux_slim",
+          "rate_usd_per_min": 0.002,
+          "ceil_minutes": 0.0,
+          "actions_cost_usd_notional": 0.0,
+          "model": null
+        }
+      ]
+    }
+  ]
+}
